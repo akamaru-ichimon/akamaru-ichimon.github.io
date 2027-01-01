@@ -4,6 +4,7 @@
 <meta property="og:title" content="赤まる一問一答"><meta property="og:description" content="中学生のための無料の一問一答。歴史・地理・公民・理科・英単語を、定期テストと高校入試に向けて4択で練習できます。"><meta property="og:type" content="website"><meta property="og:image" content="https://akamaru-ichimon.github.io/icon.png"><meta property="og:url" content="https://akamaru-ichimon.github.io/"><meta name="twitter:card" content="summary">
 <link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preload" href="questions.json" as="fetch" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#16202a);--grid:light-dark(#e3edf6,#202e3b);--card:light-dark(#fff,#1f2c38);--ink:light-dark(#26292e,#edf2f6);--sub:light-dark(#59626c,#a9b7c4);--line:light-dark(#b9cfe2,#3c5165);--blue:light-dark(#1b64a8,#86bff0);--fill:light-dark(#1b64a8,#2f7cc0);--pale:light-dark(#e4f0fb,#223d55);--mark:light-dark(#ffe58a,#75611a);--ng:light-dark(#c0242f,#ff9a9c);--ngp:light-dark(#fdeaea,#46262b)}
@@ -32,12 +33,14 @@ h1{font-size:clamp(34px,10vw,46px);line-height:1.2;padding-top:26px}
 .sub b{background:#fff;color:#26292e;font:600 clamp(20px,5.6vw,26px)/1.3 "Klee One","Zen Kaku Gothic New",sans-serif;padding:14px 6px;text-align:center;border-radius:3px}
 .sub span{color:#fff;font-size:14px;line-height:1.5}.bar{display:block;height:8px;background:#ffffff55;border-radius:4px;overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:#fff}
 .seg{display:flex;border:1.5px solid var(--line);border-radius:8px;overflow:hidden;background:var(--card);width:fit-content}.seg button{border:0;border-radius:0;min-height:44px;background:none;padding:6px 16px}.seg button[aria-pressed=true]{background:var(--pale);color:var(--blue)}.seg button:focus-visible{outline-offset:-3px}
+.first{background:var(--card);border:2px solid var(--blue);border-radius:8px;padding:14px 16px 16px;margin:0 0 20px;position:relative}.first b{font-size:18px}.first p{margin:2px 0 12px;font-size:15px}
+.wait{grid-column:1/-1;min-height:350px;display:grid;place-content:center;color:var(--sub);font-weight:700;text-align:center}
 .look{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:22px}
 .foot{color:var(--sub);font-size:14px;padding:20px 0 40px}
 .flag{background:var(--card);border:1.5px solid var(--line);border-radius:8px;padding:14px;margin-top:20px}
 .flag ul{margin:6px 0 10px;padding-left:20px;font-size:15px}
 </style>
-<main id="home"><div class="hero"><div><p class="tagl">定期テスト・高校入試</p><h1><i>赤まる</i><br><mark>一問一答</mark></h1><div class="seg" id="lv" style="margin-top:18px"></div><p id="lvt" style="color:var(--sub);margin-block:8px 16px"></p></div><img src="chara_open.webp" alt="" width="480" height="480"></div><div class="books" id="subs"></div><button class="go" id="weak">間違えた問題を復習</button>
+<main id="home"><div class="hero"><div><p class="tagl">定期テスト・高校入試</p><h1><i>赤まる</i><br><mark>一問一答</mark></h1><div class="seg" id="lv" style="margin-top:18px"></div><p id="lvt" style="color:var(--sub);margin-block:8px 16px"></p></div><img src="chara_open.webp" alt="" width="480" height="480"></div><div class="first" id="first" hidden><b>はじめての人へ</b><p>まずは10問、4択で試してみよう。教科を選んで始めるときは、下の本を押してね。</p><button class="go" id="try">5教科から10問を試す</button></div><div class="books" id="subs"><p class="wait">問題を読み込んでいます…</p></div><button class="go" id="weak" hidden>間違えた問題を復習</button>
 <div class="look"><b>見た目</b><div class="seg" id="look"></div></div>
 <div class="flag" id="flag" hidden><b>気になる問題</b><ul id="flist"></ul><button id="fcopy">まとめてコピー</button> <button id="fclear" class="txt">消す</button></div>
 <p class="foot">問題は、生成AIで作り、内容を確かめながら増やしています。まちがいが残っていることもあるので、大事なところは教科書でも確かめてください。<br>解いた記録は、この端末のブラウザにだけ残ります。名前やメールは集めません。<br>日本地図：Victor Cazanave「Map of Japan」(CC BY 4.0)をもとに作成</p></main>
@@ -115,7 +118,7 @@ look();
 function pen(box,t,ks=[]){box.replaceChildren();let i=0;while(i<t.length){const h=ks.map(k=>[t.indexOf(k,i),k]).filter(x=>x[0]>=0).sort((a,b)=>a[0]-b[0])[0];if(!h){box.append(t.slice(i));break}box.append(t.slice(i,h[0]),el('mark',h[1]));i=h[0]+h[1].length}}
 const show=id=>{for(const i of['home','set','quiz','res'])$(i).hidden=i!==id;scrollTo(0,0)};
 function home(){run=null;$('lv').replaceChildren(...[['n','定期テスト'],['x','入試対策']].map(([k,t])=>{const b=el('button',t);b.setAttribute('aria-pressed',k===lv);b.onclick=()=>{lv=k;home()};return b}));$('lvt').textContent=lv==='x'?'愛知県の公立入試に合わせた、マーク式の実戦問題':'一問一答で、用語と単語を確実に覚える';$('subs').replaceChildren(...Object.entries(S).map(([k,s])=>{const a=Q.filter(q=>q.s===k&&(q.l||'n')===lv),d=a.filter(done).length,b=el('button',null,'sub'),t=el('span',`習得 ${d}/${a.length}`),bar=el('span',null,'bar'),i=el('i');b.style.setProperty('--c',s.c);i.style.width=d/a.length*100+'%';bar.append(i);t.append(bar);b.append(el('b',nm(k,lv)),t);b.onclick=()=>setup(k);return b}));
- const w=Q.filter(weak).length;$('weak').hidden=!w;$('weak').textContent=`間違えた問題を復習（${w}問）`;
+ $('first').hidden=Object.keys(st.p).length>0;const w=Q.filter(weak).length;$('weak').hidden=!w;$('weak').textContent=`間違えた問題を復習（${w}問）`;
  $('flag').hidden=!st.f.length;$('flist').replaceChildren(...st.f.map(i=>Q.find(q=>q.id===i)).filter(Boolean).map(q=>el('li',`${qtext(q)}（${q.id}）`)));$('fcopy').textContent='まとめてコピー';show('home')}
 const chips=(box,list,on,tap)=>box.replaceChildren(...list.map(([v,t])=>{const b=el('button',t);b.type='button';b.setAttribute('aria-pressed',on(v));b.onclick=()=>{tap(v);draw()};return b}));
 const lvl=q=>q.s===cur.s&&(q.l||'n')===lv,pool=()=>Q.filter(q=>lvl(q)&&(!cur.u.length||cur.u.includes(q.u)));
@@ -168,7 +171,11 @@ $('odd').onclick=()=>{const i=run.list[run.i].id;st.f=st.f.includes(i)?st.f.filt
 $('fcopy').onclick=async()=>{const t=st.f.map(i=>Q.find(q=>q.id===i)).filter(Boolean).map(q=>`${q.id} ${qtext(q)} → ${atext(q)}`).join('\n');try{await navigator.clipboard.writeText('気になる問題\n'+t);$('fcopy').textContent='コピーしました'}catch{$('fcopy').textContent='コピーできませんでした'}};
 $('fclear').onclick=()=>{st.f=[];save();home()};
 $('weak').onclick=()=>{begin(mix(Q.filter(weak)).slice(0,20),'ej');run.rev=1};
+// はじめての人向け：定期テストの4択を、5教科から2問ずつ
+$('try').onclick=()=>{begin(mix(Object.keys(S).flatMap(k=>mix(Q.filter(q=>q.s===k&&!q.l&&!q.m&&!q.d)).slice(0,2))),'ej');run.rev=1};
 $('again').onclick=()=>{const m=run.m,v=run.rev;begin(mix(run.miss),m);run.rev=v};$('same').onclick=start;$('start').onclick=start;$('quit').onclick=home;
 for(const b of document.querySelectorAll('[data-home]'))b.onclick=home;
-try{[Q,MAP]=await Promise.all(['questions.json','map.json'].map(f=>fetch(f).then(r=>{if(!r.ok)throw 0;return r.json()})));home()}catch{$('weak').hidden=true;$('subs').textContent='問題を読み込めませんでした。ページを開き直してください。'}
+const get=f=>fetch(f).then(r=>{if(!r.ok)throw 0;return r.json()}),two=f=>get(f).catch(()=>get(f));
+two('map.json').then(m=>{MAP=m;const q=run?.list[run.i];if(q?.m&&!$('quiz').hidden)drawMap(q.m)}).catch(()=>{});
+try{Q=await two('questions.json');home()}catch{$('weak').hidden=true;const b=el('button','もう一度読み込む');b.onclick=()=>location.reload();const w=el('div',null,'wait');w.append(el('p','問題を読み込めませんでした。'),b);$('subs').replaceChildren(w)}
 </script></body></html>
