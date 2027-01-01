@@ -50,13 +50,15 @@ h1{font-size:clamp(34px,10vw,46px);line-height:1.2;padding-top:26px}
 #set h2{font-size:36px;line-height:1.2;margin:8px 0 4px}
 fieldset{border:0;padding:0;margin:22px 0 0}legend{font-weight:700;padding:0;margin-bottom:8px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}.chips button[aria-pressed=true]{background:var(--pale);border-color:var(--blue);color:var(--blue)}
-#start{margin:28px 0 40px}
+#units{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}#units button{font-size:15px;word-break:auto-phrase;text-align:left;padding:8px 12px;line-height:1.4;display:flex;flex-direction:column;justify-content:space-between;gap:4px}#units span{display:block;width:100%;font-size:14px;font-weight:500;color:var(--sub)}#units i{display:block;height:5px;margin-top:3px;border-radius:3px;background:var(--line);overflow:hidden}#units i::before{content:"";display:block;height:100%;width:var(--w);background:var(--blue)}
+@media(min-width:560px){#units{grid-template-columns:repeat(3,minmax(0,1fr))}}
+#start{margin:0}.stick{position:sticky;bottom:0;background:linear-gradient(transparent,var(--bg) 24px);margin-inline:-18px;padding-inline:18px!important;padding:24px 0 max(18px,env(safe-area-inset-bottom,0px))}
 </style>
 <main id="set" hidden><div class="bar2"><button class="txt" data-home>← 教科を選ぶ</button></div><h2 id="sname"></h2><p id="sinfo" style="color:var(--sub)"></p>
 <fieldset><legend>範囲（いくつでも）</legend><div class="chips" id="units"></div></fieldset>
 <fieldset id="mf"><legend>出し方</legend><div class="chips" id="modes"></div></fieldset>
 <fieldset><legend>問題数</legend><div class="chips" id="nums"></div></fieldset>
-<button class="go" id="start">始める</button></main>
+<div class="stick"><button class="go" id="start">始める</button></div></main>
 <style>
 body:has(#quiz:not([hidden])){--grid:light-dark(#f1f6fa,#1a2631)}.tk{display:inline-block;max-width:100%}
 #quiz{min-height:100%;display:flex;flex-direction:column}
@@ -86,6 +88,8 @@ body:has(#quiz:not([hidden])){--grid:light-dark(#f1f6fa,#1a2631)}.tk{display:inl
 #tray{background:var(--card);border:1.5px solid var(--line);border-radius:8px;padding:12px;margin-bottom:14px;font-size:19px;line-height:2.5;min-height:110px}#tray button{min-height:44px;padding:4px 12px;margin-inline:2px;line-height:1.3;border-color:var(--blue);color:var(--blue)}#tray i{display:inline-block;width:48px;border-bottom:2px solid var(--line);margin-inline:3px}#bank button{font-size:18px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 #sp{display:flex;gap:8px}#sp input{flex:1;height:56px;border:1.5px solid var(--line);border-radius:8px;padding:0 14px;font-size:22px;background:var(--card)}#sp button{border-color:var(--blue);color:var(--blue)}
+#hint{margin-bottom:10px;font-weight:700}#hint small{display:block;color:var(--ng);font-size:15px;font-weight:700}#pass{align-self:start;margin-top:6px}
+#nm{grid-column:1/-1;font-size:18px;overflow-wrap:anywhere}#note #nm{margin-top:10px}#nm s{color:var(--ng);text-decoration-thickness:2px}#na u{text-decoration-color:var(--ng);text-decoration-thickness:3px;text-underline-offset:4px}
 </style>
 <main id="quiz" hidden><div class="bar2"><button class="txt" id="quit">やめる</button><span id="cnt"></span></div><div class="prog"><i id="pg"></i></div>
 <p id="unit"></p><h2 id="q"></h2><div id="body" hidden></div><button id="say" style="align-self:start;margin-bottom:14px" hidden>発音を聞く</button><div id="map" hidden></div>
@@ -93,8 +97,9 @@ body:has(#quiz:not([hidden])){--grid:light-dark(#f1f6fa,#1a2631)}.tk{display:inl
 <div class="ans" id="ans" hidden><span id="at"></span><button id="sheet">赤シートをめくる</button></div>
 <div class="opts" id="opts" hidden></div>
 <div id="tf" hidden></div><div id="ord" hidden><p id="tray"></p><div class="chips" id="bank"></div></div><button class="go" id="fix" style="margin-top:14px" hidden>答え合わせ</button>
-<form id="sp" hidden><input id="spell" aria-label="英語のつづり" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="英語を入力"><button>答える</button></form>
-<div id="note" aria-live="polite" hidden><div class="face" id="face"></div><div><b id="nh"></b><p id="na" hidden></p><p id="nt"></p><p class="y" id="ny"></p><button class="txt" id="odd">この問題が気になる</button></div></div>
+<p id="hint" hidden><span id="ht"></span><small id="hw" role="status"></small></p>
+<form id="sp" hidden><input id="spell" aria-label="英語のつづり" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="英語を入力"><button>答える</button></form><button class="txt" id="pass" hidden>わからない</button>
+<div id="note" aria-live="polite" hidden><div class="face" id="face"></div><div><b id="nh"></b><p id="na" hidden></p><p id="nm" hidden></p><p id="nt"></p><p class="y" id="ny"></p><button class="txt" id="odd">この問題が気になる</button></div></div>
 <div id="act"><div class="two" id="self" hidden><button id="ng">まだ</button><button id="ok" style="border-color:var(--blue);color:var(--blue)">覚えた</button></div><button class="go" id="next" hidden>次へ</button></div></main>
 <style>
 .fin{display:grid;grid-template-columns:minmax(0,1fr) clamp(140px,42vw,220px);align-items:center}.fin img{display:block;width:100%;height:auto}#talk{background:var(--card);border:1.5px solid var(--blue);border-radius:8px;padding:10px 14px;font-weight:700;margin-bottom:12px;word-break:auto-phrase}
@@ -122,12 +127,13 @@ look();
 function pen(box,t,ks=[]){box.replaceChildren();let i=0;while(i<t.length){const h=ks.map(k=>[t.indexOf(k,i),k]).filter(x=>x[0]>=0).sort((a,b)=>a[0]-b[0])[0];if(!h){box.append(t.slice(i));break}box.append(t.slice(i,h[0]),el('mark',h[1]));i=h[0]+h[1].length}}
 const show=id=>{for(const i of['home','set','quiz','res'])$(i).hidden=i!==id;scrollTo(0,0)};
 function home(){run=null;$('lv').replaceChildren(...[['n','定期テスト'],['x','入試対策']].map(([k,t])=>{const b=el('button',t);b.setAttribute('aria-pressed',k===lv);b.onclick=()=>{lv=k;home()};return b}));$('lvt').textContent=lv==='x'?'愛知県の公立入試に合わせた、マーク式の実戦問題':'一問一答で、用語と単語を確実に覚える';$('subs').replaceChildren(...Object.entries(S).map(([k,s])=>{const a=Q.filter(q=>q.s===k&&(q.l||'n')===lv),d=a.filter(done).length,b=el('button',null,'sub'),t=el('span',`習得 ${d}/${a.length}`),bar=el('span',null,'bar'),i=el('i');b.style.setProperty('--c',s.c);i.style.width=d/a.length*100+'%';bar.append(i);t.append(bar);b.append(el('b',nm(k,lv)),t);b.onclick=()=>setup(k);return b}));
- $('first').hidden=Object.keys(st.p).length>0;const kp=kept();$('cont').hidden=!kp;if(kp)$('cont').textContent=kp.i<kp.list.length?`続きから（${kp.i+1} / ${kp.list.length}問目）`:'前回の結果を見る';const w=Q.filter(weak).length;$('weak').hidden=!w;$('weak').textContent=`間違えた問題を復習（${w}問）`;
+ $('first').hidden=Object.keys(st.p).length>0;const kp=kept();$('cont').hidden=!kp;if(kp)$('cont').textContent=kp.i<kp.list.length?`続きから（${kp.i+1} / ${kp.list.length}問目）`:'前回の結果を見る';const w=Q.filter(weak).length;$('weak').hidden=!w;$('weak').textContent=w>20?`間違えた問題を復習（${w}問のうち20問）`:`間違えた問題を復習（${w}問）`;
  $('flag').hidden=!st.f.length;$('flist').replaceChildren(...st.f.map(i=>Q.find(q=>q.id===i)).filter(Boolean).map(q=>el('li',`${qtext(q)}（${q.id}）`)));$('fcopy').textContent='まとめてコピー';show('home')}
 const chips=(box,list,on,tap)=>box.replaceChildren(...list.map(([v,t])=>{const b=el('button',t);b.type='button';b.setAttribute('aria-pressed',on(v));b.onclick=()=>{tap(v);draw()};return b}));
 const lvl=q=>q.s===cur.s&&(q.l||'n')===lv,pool=()=>Q.filter(q=>lvl(q)&&(!cur.u.length||cur.u.includes(q.u)));
 function draw(){const us=[...new Set(Q.filter(lvl).map(q=>q.u))];$('sname').textContent=nm(cur.s,lv)+(lv==='x'?' 入試対策':'');$('mf').hidden=lv==='x';
  chips($('units'),[['','全範囲'],...us.map(u=>[u,u])],v=>v?cur.u.includes(v):!cur.u.length,v=>{cur.u=!v?[]:cur.u.includes(v)?cur.u.filter(x=>x!==v):[...cur.u,v]});
+ [...$('units').children].forEach((b,i)=>{const a=Q.filter(q=>lvl(q)&&(!i||q.u===us[i-1])),d=a.filter(done).length,t=el('span',`習得 ${d}/${a.length}`),g=el('i');g.style.setProperty('--w',d/a.length*100+'%');t.append(g);b.append(t)});
  chips($('modes'),cur.s==='e'?[['ej','英→日 4択'],['je','日→英 4択'],['spell','つづり入力'],['card','赤シート']]:[['ej','4択'],['card','赤シート']],v=>cur.m===v,v=>cur.m=v);
  const n=pool().length;chips($('nums'),[[10,'10問'],[20,'20問'],[50,'50問'],[0,'全部']].filter(([v])=>!v||v<n||v===10),v=>cur.n===v,v=>cur.n=v);
  $('sinfo').textContent=`選んだ範囲に${n}問あります`;$('start').textContent=`${cur.n?Math.min(cur.n,n):n}問を始める`}
@@ -144,7 +150,7 @@ function ask(){const r=run,q=r.list[r.i],m=q.w?r.m:q.tf?'tf':q.od?'ord':(q.d||r.
  $('map').hidden=!q.m;if(q.m)drawMap(q.m);
  $('ans').hidden=m!=='card';$('ans').classList.remove('off');$('at').textContent='';
  $('opts').hidden=!(m==='ej'||m==='je');$('sp').hidden=m!=='spell';$('tf').hidden=m!=='tf';$('ord').hidden=m!=='ord';$('fix').hidden=!(m==='tf'||m==='ord');$('fix').textContent='答え合わせ';if(m==='tf')askTf(q);if(m==='ord')askOrd(q);$('note').hidden=$('self').hidden=$('next').hidden=true;
- if(m==='spell'){$('unit').textContent+=`　ヒント：${q.w[0]} で始まる${q.w.length}文字`;$('spell').value='';$('spell').disabled=false;$('sp').lastChild.disabled=false;$('spell').focus()}
+ $('hint').hidden=$('pass').hidden=m!=='spell';$('hw').textContent='';if(m==='spell'){$('ht').textContent=`ヒント：${q.w[0]==='l'?'l（エル）':q.w[0]} で始まる${q.w.length}文字`;$('spell').value='';$('spell').disabled=false;$('sp').lastChild.disabled=false;$('spell').focus()}
  if(!$('opts').hidden){const f=m==='je'?x=>x.w:x=>x.j,right=q.w?f(q):q.a,c=q.w?mix(Q.filter(x=>x.w&&x.p===q.p&&x.id!==q.id)).slice(0,3).map(f):q.c;
   $('opts').replaceChildren(...mix([right,...c]).map(t=>{const b=el('button');b.append(words(t));b.onclick=()=>{if(r.lock)return;for(const o of $('opts').children){o.disabled=true;if(o.textContent===right)o.className='r'}if(t!==right)b.className='w';judge(t===right)};return b}))}
  scrollTo(0,0)}
@@ -162,7 +168,7 @@ function drawFig(f){const F=window.FIG?.[f],b=$('fig');b.hidden=!F;b.innerHTML=F
 function drawBody(q){const b=$('body');b.hidden=!(q.b||q.t);b.replaceChildren(...(q.b||[]).map(t=>el('p',t)));if(q.t){const w=el('div',null,'scroll'),t=el('table');q.t.forEach((row,i)=>{const tr=el('tr');row.forEach((c,j)=>tr.append(el(i&&j?'td':'th',c)));t.append(tr)});w.append(t);b.append(w)}}
 function drawMap(id){const ns='http://www.w3.org/2000/svg',s=document.createElementNS(ns,'svg');s.setAttribute('viewBox','95 0 343 400');s.setAttribute('role','img');s.setAttribute('aria-label','日本地図。1つの県が赤くぬられている');for(const l of MAP){const p=document.createElementNS(ns,'path');p.setAttribute('d',l.d);if(l.id===id)p.setAttribute('class','on');s.append(p)}$('map').replaceChildren(s)}
 const face=(e,n)=>e.style.backgroundImage=`url(chara_${n}.webp)`;
-function note(q,head,ok){face($('face'),ok?'laugh':'smile');$('nh').textContent=head;$('na').hidden=ok!==false;if(ok===false)$('na').replaceChildren('答え：',words(q.w&&run.now!=='ej'?q.w:atext(q)));$('nt').textContent=q.w?`${q.w}：${q.j}`:q.n;$('ny').textContent=q.w?`${q.x} ${q.y}`:'';$('odd').textContent=st.f.includes(q.id)?'気になる問題に入れました':'この問題が気になる';$('note').hidden=false;if(q.w&&voice())$('say').hidden=false}
+function note(q,head,ok){face($('face'),ok?'laugh':'smile');$('nh').textContent=head;$('nm').hidden=true;$('na').hidden=ok!==false;if(ok===false)$('na').replaceChildren('答え：',words(q.w&&run.now!=='ej'?q.w:atext(q)));$('nt').textContent=q.w?`${q.w}：${q.j}`:q.n;$('ny').textContent=q.w?`${q.x} ${q.y}`:'';$('odd').textContent=st.f.includes(q.id)?'気になる問題に入れました':'この問題が気になる';$('note').hidden=false;if(q.w&&voice())$('say').hidden=false}
 function count(ok){const r=run,q=r.list[r.i];r.lock=true;ok?r.ok++:r.miss.push(q);keep();mark(q,ok)}
 // 途中でやめたり、ページが閉じたりしても、次に解く問題から再開できるように残す
 function keep(){const r=run,id=q=>q.id;st.r={q:r.list.map(id),i:r.i+1,m:r.m,ok:r.ok,x:r.miss.map(id),v:r.rev?1:0,c:cur,l:lv}}
@@ -171,9 +177,17 @@ $('cont').onclick=()=>{const r=kept(),k=st.r;if(!r)return home();cur=k.c||cur;lv
 function judge(ok){const q=run.list[run.i];if(run.lock)return;count(ok);$('note').className=ok?'':'miss';note(q,ok?'正解':'不正解',ok);$('next').hidden=false;$('next').textContent=run.i+1<run.list.length?'次へ':'結果を見る';$('next').focus({preventScroll:true});$('note').scrollIntoView({block:'nearest'})}
 const step=()=>{if(++run.i<run.list.length)ask();else end()};
 function end(){const r=run;delete st.r;save();$('sc').textContent=`${r.ok} / ${r.list.length}問`;const rate=r.ok/r.list.length;$('rf').src=`chara_${rate===1?'laugh':rate>=.6?'open':'smile'}.webp`;$('talk').textContent=rate===1?'全部できたね。すごい！':rate>=.8?'あと少しで満点！':rate>=.6?'いい調子。間違えた問題だけ、もう1回やってみよう。':'間違えた問題が見つかったのは、いいこと。1つずつ覚えよう。';$('rm').textContent=r.miss.length?'間違えた問題は、2回続けて正解するまで復習に残ります。':'全問正解です。';$('rl').replaceChildren(...r.miss.map(q=>{const l=el('li',qtext(q));l.append(el('b',atext(q)));return l}));$('again').hidden=!r.miss.length;$('same').hidden=!!r.rev;show('res')}
-$('sheet').onclick=()=>{const q=run.list[run.i];$('at').textContent=atext(q);$('ans').classList.add('off');note(q,'解説');$('self').hidden=false};
+$('sheet').onclick=()=>{const q=run.list[run.i];$('at').textContent=atext(q);$('ans').classList.add('off');$('note').className='';note(q,'解説');$('self').hidden=false};
 $('ok').onclick=()=>{count(true);step()};$('ng').onclick=()=>{count(false);step()};$('next').onclick=step;
-$('sp').onsubmit=e=>{e.preventDefault();const v=$('spell').value.trim().toLowerCase();if(!v||run.lock)return;$('spell').disabled=true;$('sp').lastChild.disabled=true;judge(v===run.list[run.i].w)};
+$('sp').onsubmit=e=>{e.preventDefault();const v=$('spell').value.normalize('NFKC').trim().toLowerCase(),w=run.list[run.i].w;if(run.lock)return;
+ if(!/^[a-z' -]+$/.test(v)){$('hw').textContent=v?'英語のアルファベットで入力してください':'英語を入力するか、「わからない」を押してください';return $('spell').focus()}
+ spelled(v===w);if(v!==w)compare(v,w)};
+function spelled(ok){$('hw').textContent='';$('hint').hidden=$('pass').hidden=true;$('spell').disabled=$('sp').lastChild.disabled=true;judge(ok)}
+$('pass').onclick=()=>{if(!run.lock)spelled(false)};
+// まちがえたつづりを正しい単語と並べ、ちがう文字に印を付ける（似ていないときは印なし）
+function compare(a,b){const L=Array.from({length:a.length+1},()=>Array(b.length+1).fill(0));for(let i=a.length;i--;)for(let j=b.length;j--;)L[i][j]=a[i]===b[j]?L[i+1][j+1]+1:Math.max(L[i+1][j],L[i][j+1]);
+ const near=L[0][0]*2>=b.length,x=el('span'),y=el('span');let i=0,j=0;while(i<a.length||j<b.length){if(i<a.length&&j<b.length&&a[i]===b[j]){x.append(a[i++]);y.append(b[j++])}else if(j>=b.length||(i<a.length&&L[i+1][j]>=L[i][j+1]))x.append(near?el('s',a[i++]):a[i++]);else y.append(near?el('u',b[j++]):b[j++])}
+ $('nm').replaceChildren('あなたの答え：',x);$('nm').hidden=false;$('na').replaceChildren('答え：',y)}
 $('say').onclick=()=>say(run.list[run.i].w);
 $('odd').onclick=()=>{const i=run.list[run.i].id;st.f=st.f.includes(i)?st.f.filter(x=>x!==i):[...st.f,i];save();$('odd').textContent=st.f.includes(i)?'気になる問題に入れました':'この問題が気になる'};
 $('fcopy').onclick=async()=>{const t=st.f.map(i=>Q.find(q=>q.id===i)).filter(Boolean).map(q=>`${q.id} ${qtext(q)} → ${atext(q)}`).join('\n');try{await navigator.clipboard.writeText('気になる問題\n'+t);$('fcopy').textContent='コピーしました'}catch{$('fcopy').textContent='コピーできませんでした'}};
