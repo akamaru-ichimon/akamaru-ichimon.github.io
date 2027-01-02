@@ -1153,5 +1153,1450 @@
    "h195",
    "xh35"
   ]
+ },
+ {
+  "id": "kr05",
+  "s": "r",
+  "u": "化学",
+  "v": 1,
+  "t": "酸とアルカリ、ちょうど中性はいつ？",
+  "st": [
+   {
+    "h": "性質を決める、2つのイオン",
+    "p": [
+     "酸性の水溶液には水素イオン（H⁺）が、アルカリ性の水溶液には水酸化物イオン（OH⁻）がある。この2つが、性質のもと。",
+     "うすい塩酸とうすい水酸化ナトリウム水溶液で見てみよう。"
+    ],
+    "k": [
+     "水素イオン（H⁺）",
+     "水酸化物イオン（OH⁻）"
+    ],
+    "tb": [
+     [
+      "水溶液",
+      "中にあるイオン"
+     ],
+     [
+      "塩酸",
+      "H⁺ と Cl⁻"
+     ],
+     [
+      "水酸化ナトリウム水溶液",
+      "Na⁺ と OH⁻"
+     ]
+    ]
+   },
+   {
+    "h": "出会うと、水になる",
+    "p": [
+     "2つを混ぜると、H⁺とOH⁻が1個ずつ結びついて水になる。たがいの性質を打ち消すこの反応が、中和。",
+     "このとき、酸の陰イオンとアルカリの陽イオンからできる物質を塩（えん）という。ここでは塩化ナトリウムで、水の中ではイオンに分かれている。"
+    ],
+    "k": [
+     "1個ずつ結びついて水になる",
+     "塩（えん）"
+    ],
+    "f": [
+     "H⁺ ＋ OH⁻",
+     "H₂O（水）"
+    ]
+   },
+   {
+    "h": "H⁺がなくなるまで、酸性",
+    "p": [
+     "図は、H⁺が2個ある塩酸に、水酸化ナトリウム水溶液を加えたところ。H⁺が残る間は酸性、なくなると中性。さらに加えると、OH⁻があまってアルカリ性になる。",
+     "BTB溶液の色は、黄、緑、青と変わる。"
+    ],
+    "k": [
+     "H⁺が残る間は酸性",
+     "黄、緑、青"
+    ],
+    "g": {
+     "a": "水酸化ナトリウム水溶液を1個分、2個分、3個分加えたときのイオン。1個分ではH⁺が残り酸性、2個分で中性、3個分ではOH⁻が残りアルカリ性",
+     "h": 192,
+     "s": "<rect x=\"11\" y=\"48\" width=\"94\" height=\"110\" class=\"water\"/><path d=\"M8 34V152Q8 160 16 160H100Q108 160 108 152V34\"/><text x=\"58.0\" y=\"20.0\" text-anchor=\"middle\" class=\"s\">1個分加える</text><text x=\"58.0\" y=\"182.0\" text-anchor=\"middle\">酸性</text><text x=\"35.0\" y=\"70.0\" text-anchor=\"middle\" class=\"rt\">H⁺</text><text x=\"81.0\" y=\"70.0\" text-anchor=\"middle\" class=\"s\">Cl⁻</text><text x=\"35.0\" y=\"97.0\" text-anchor=\"middle\" class=\"s\">Cl⁻</text><text x=\"81.0\" y=\"97.0\" text-anchor=\"middle\" class=\"s\">Na⁺</text><text x=\"35.0\" y=\"124.0\" text-anchor=\"middle\" class=\"s\">H₂O</text><rect x=\"123\" y=\"48\" width=\"94\" height=\"110\" class=\"water\"/><path d=\"M120 34V152Q120 160 128 160H212Q220 160 220 152V34\"/><text x=\"170.0\" y=\"20.0\" text-anchor=\"middle\" class=\"s\">2個分加える</text><text x=\"170.0\" y=\"182.0\" text-anchor=\"middle\">中性</text><text x=\"147.0\" y=\"70.0\" text-anchor=\"middle\" class=\"s\">Cl⁻</text><text x=\"193.0\" y=\"70.0\" text-anchor=\"middle\" class=\"s\">Na⁺</text><text x=\"147.0\" y=\"97.0\" text-anchor=\"middle\" class=\"s\">Cl⁻</text><text x=\"193.0\" y=\"97.0\" text-anchor=\"middle\" class=\"s\">Na⁺</text><text x=\"147.0\" y=\"124.0\" text-anchor=\"middle\" class=\"s\">H₂O</text><text x=\"193.0\" y=\"124.0\" text-anchor=\"middle\" class=\"s\">H₂O</text><rect x=\"235\" y=\"48\" width=\"94\" height=\"110\" class=\"water\"/><path d=\"M232 34V152Q232 160 240 160H324Q332 160 332 152V34\"/><text x=\"282.0\" y=\"20.0\" text-anchor=\"middle\" class=\"s\">3個分加える</text><text x=\"282.0\" y=\"182.0\" text-anchor=\"middle\">アルカリ性</text><text x=\"259.0\" y=\"70.0\" text-anchor=\"middle\" class=\"rt\">OH⁻</text><text x=\"305.0\" y=\"70.0\" text-anchor=\"middle\" class=\"s\">Cl⁻</text><text x=\"259.0\" y=\"97.0\" text-anchor=\"middle\" class=\"s\">Na⁺</text><text x=\"305.0\" y=\"97.0\" text-anchor=\"middle\" class=\"s\">Na⁺</text><text x=\"259.0\" y=\"124.0\" text-anchor=\"middle\" class=\"s\">Cl⁻</text><text x=\"305.0\" y=\"124.0\" text-anchor=\"middle\" class=\"s\">Na⁺</text><text x=\"259.0\" y=\"151.0\" text-anchor=\"middle\" class=\"s\">H₂O</text><text x=\"305.0\" y=\"151.0\" text-anchor=\"middle\" class=\"s\">H₂O</text>"
+    }
+   },
+   {
+    "h": "中性になる量は、比で決まる",
+    "p": [
+     "ある塩酸20cm³が、ある水酸化ナトリウム水溶液10cm³で、ちょうど中性になったとする。塩酸が2倍ならH⁺も2倍なので、必要な量も2倍。比は、いつも2：1。"
+    ],
+    "k": [
+     "H⁺も2倍",
+     "必要な量も2倍"
+    ],
+    "tb": [
+     [
+      "塩酸",
+      "必要な水酸化ナトリウム水溶液"
+     ],
+     [
+      "20cm³",
+      "10cm³"
+     ],
+     [
+      "40cm³",
+      "20cm³"
+     ],
+     [
+      "60cm³",
+      "30cm³"
+     ]
+    ]
+   },
+   {
+    "h": "入試では、ここを聞かれる",
+    "p": [
+     "水酸化ナトリウム水溶液の濃さを2倍にすると？ 同じ体積の中のOH⁻が2倍になるので、必要な量は半分。上の塩酸20cm³なら、10cm³が5cm³になる。",
+     "中和が起こるのは中性のときだけ、はまちがい。まだ酸性でも、加えた分は中和している。"
+    ],
+    "k": [
+     "必要な量は半分",
+     "まだ酸性でも、加えた分は中和している"
+    ]
+   }
+  ],
+  "q": [
+   "r109",
+   "r013",
+   "r132",
+   "r062",
+   "xr33"
+  ]
+ },
+ {
+  "id": "kr06",
+  "s": "r",
+  "u": "生物",
+  "v": 1,
+  "t": "細胞が分かれても、染色体が減らないのはなぜ？",
+  "st": [
+   {
+    "h": "根は、先のほうでのびる",
+    "p": [
+     "根の先に近い所では、1つの細胞が2つに分かれる細胞分裂がさかん。分かれてできた小さな細胞が、それぞれ大きくなる。",
+     "数が増えることと、大きくなること。この2つで、根がのびる。"
+    ],
+    "k": [
+     "根の先に近い所",
+     "数が増えることと、大きくなること"
+    ],
+    "f": [
+     "細胞が分かれて、数が増える",
+     "1つ1つが大きくなる",
+     "根がのびる"
+    ]
+   },
+   {
+    "h": "分かれる前に、コピーする",
+    "p": [
+     "核の中の染色体には、遺伝子がある。そのまま2つに分けると、半分になって足りない。",
+     "だから、分かれる前に染色体を複製して、同じものを2本ずつにする。それを1本ずつ分けるので、数は元と同じ。これが体細胞分裂。"
+    ],
+    "k": [
+     "染色体を複製",
+     "数は元と同じ"
+    ]
+   },
+   {
+    "h": "分かれる順番",
+    "p": [
+     "図は、染色体が2本の細胞の例。同じものが2本ずつついた染色体が見え、中央に並び、1本ずつ両はしに分かれる。最後に仕切りができて、細胞が2つになる。"
+    ],
+    "k": [
+     "中央に並び",
+     "両はしに分かれる"
+    ],
+    "g": {
+     "a": "植物の体細胞分裂の順番。①染色体が見える、②中央に並ぶ、③両はしに分かれる、④仕切りができる",
+     "h": 272,
+     "s": "<rect x=\"20\" y=\"26\" width=\"130\" height=\"78\" rx=\"6\"/><text x=\"24.0\" y=\"18.0\" text-anchor=\"start\">①</text><text x=\"85.0\" y=\"123.0\" text-anchor=\"middle\" class=\"s\">染色体が見える</text><path class=\"r\" d=\"M70 47q4 11 0 22\"/><path class=\"r\" d=\"M76 47q4 11 0 22\"/><path class=\"bl\" d=\"M96 63q4 11 0 22\"/><path class=\"bl\" d=\"M102 63q4 11 0 22\"/><rect x=\"190\" y=\"26\" width=\"130\" height=\"78\" rx=\"6\"/><text x=\"194.0\" y=\"18.0\" text-anchor=\"start\">②</text><text x=\"255.0\" y=\"123.0\" text-anchor=\"middle\" class=\"s\">中央に並ぶ</text><path class=\"r\" d=\"M250 39q4 11 0 22\"/><path class=\"r\" d=\"M256 39q4 11 0 22\"/><path class=\"bl\" d=\"M250 69q4 11 0 22\"/><path class=\"bl\" d=\"M256 69q4 11 0 22\"/><rect x=\"20\" y=\"164\" width=\"130\" height=\"78\" rx=\"6\"/><text x=\"24.0\" y=\"156.0\" text-anchor=\"start\">③</text><text x=\"85.0\" y=\"261.0\" text-anchor=\"middle\" class=\"s\">両はしに分かれる</text><path class=\"r\" d=\"M44 177q4 11 0 22\"/><path class=\"bl\" d=\"M44 207q4 11 0 22\"/><path class=\"r\" d=\"M122 177q4 11 0 22\"/><path class=\"bl\" d=\"M122 207q4 11 0 22\"/><rect x=\"190\" y=\"164\" width=\"130\" height=\"78\" rx=\"6\"/><text x=\"194.0\" y=\"156.0\" text-anchor=\"start\">④</text><text x=\"255.0\" y=\"261.0\" text-anchor=\"middle\" class=\"s\">仕切りができる</text><path d=\"M255 164V242\"/><path class=\"r\" d=\"M220 177q4 11 0 22\"/><path class=\"bl\" d=\"M220 207q4 11 0 22\"/><path class=\"r\" d=\"M286 177q4 11 0 22\"/><path class=\"bl\" d=\"M286 207q4 11 0 22\"/>"
+    }
+   },
+   {
+    "h": "卵や精子は、半分にする",
+    "p": [
+     "卵と精子の染色体が体の細胞と同じ数だと、受精したときに2倍になってしまう。",
+     "だから、生殖細胞をつくるときは、染色体の数を半分にする減数分裂をする。受精すると、元の数にもどる。"
+    ],
+    "k": [
+     "半分にする減数分裂",
+     "元の数にもどる"
+    ],
+    "tb": [
+     [
+      "ヒトの細胞",
+      "染色体の数"
+     ],
+     [
+      "体の細胞",
+      "46本"
+     ],
+     [
+      "卵",
+      "23本"
+     ],
+     [
+      "精子",
+      "23本"
+     ],
+     [
+      "受精卵",
+      "46本"
+     ]
+    ]
+   },
+   {
+    "h": "入試では、ここを聞かれる",
+    "p": [
+     "体の細胞が16本の植物なら、卵細胞は8本、受精卵は16本。受精卵が細胞分裂をくり返しても、16本のまま。",
+     "観察で根をうすい塩酸にひたしてあたためるのは、細胞どうしをはなれやすくするため。染色体を染めるのは、染色液の役目。"
+    ],
+    "k": [
+     "16本のまま",
+     "はなれやすくするため"
+    ]
+   }
+  ],
+  "q": [
+   "r021",
+   "xr49",
+   "xr50",
+   "xr75"
+  ]
+ },
+ {
+  "id": "km05",
+  "s": "m",
+  "u": "図形",
+  "v": 1,
+  "t": "円周角は、中心角の半分",
+  "st": [
+   {
+    "h": "同じ弧を、2か所から見る",
+    "p": [
+     "弧ABの両はしを、円周の上の点Pから見た角∠APBが円周角。中心Oから見た角∠AOBが中心角。",
+     "同じ弧を見るとき、円周角は中心角の半分になる。"
+    ],
+    "k": [
+     "円周角は中心角の半分"
+    ],
+    "g": {
+     "a": "円周の上の点Pから弧ABを見た円周角が50°、中心Oから見た中心角が100°",
+     "h": 214,
+     "s": "<circle cx=\"170\" cy=\"112\" r=\"88\"/><path class=\"r\" d=\"M102.6 168.6L185.3 25.3L237.4 168.6\"/><path class=\"bl\" d=\"M102.6 168.6L170.0 112.0L237.4 168.6\"/><path class=\"r\" d=\"M173.3 46.1A24 24 0 0 0 193.5 47.9\"/><path class=\"bl\" d=\"M157.7 122.3A16 16 0 0 0 182.3 122.3\"/><text x=\"181.4\" y=\"74.2\" text-anchor=\"middle\" class=\"rt\">50°</text><text x=\"170.0\" y=\"151.0\" text-anchor=\"middle\">100°</text><text x=\"158.0\" y=\"108.0\" text-anchor=\"middle\">O</text><text x=\"91.8\" y=\"182.6\" text-anchor=\"middle\">A</text><text x=\"248.2\" y=\"182.6\" text-anchor=\"middle\">B</text><text x=\"187.7\" y=\"16.5\" text-anchor=\"middle\">P</text>"
+    }
+   },
+   {
+    "h": "なぜ、半分になる？",
+    "p": [
+     "PからOを通る線を引く。OPとOAは半径なので、三角形OPAは二等辺三角形。●の角は等しい。",
+     "三角形の外角は、となり合わない2つの内角の和。だから中心側は●●。右側も同じで××になる。"
+    ],
+    "k": [
+     "二等辺三角形",
+     "中心側は●●"
+    ],
+    "g": {
+     "a": "PからOを通る線で分けた図。円周角は●と×、中心角は●●と××",
+     "h": 224,
+     "s": "<circle cx=\"170\" cy=\"118\" r=\"92\"/><path d=\"M170.0 26.0L90.3 164.0L170.0 118.0\"/><path d=\"M170.0 26.0L229.1 188.5L170.0 118.0\"/><path class=\"d\" d=\"M170.0 26.0L170.0 210.0\"/><text x=\"158.1\" y=\"75.4\" text-anchor=\"middle\" class=\"s\">●</text><text x=\"178.7\" y=\"80.2\" text-anchor=\"middle\" class=\"s\">×</text><text x=\"114.4\" y=\"145.0\" text-anchor=\"middle\" class=\"s\">●</text><text x=\"211.1\" y=\"162.3\" text-anchor=\"middle\" class=\"s\">×</text><text x=\"156.0\" y=\"147.2\" text-anchor=\"middle\" class=\"s\">●●</text><text x=\"180.3\" y=\"151.2\" text-anchor=\"middle\" class=\"s\">××</text><text x=\"184.0\" y=\"112.0\" text-anchor=\"middle\">O</text><text x=\"77.6\" y=\"176.4\" text-anchor=\"middle\">A</text><text x=\"238.6\" y=\"204.8\" text-anchor=\"middle\">B</text><text x=\"170.0\" y=\"21.8\" text-anchor=\"middle\">P</text>"
+    }
+   },
+   {
+    "h": "どこから見ても、同じ角",
+    "p": [
+     "点Pを、同じ側の円周の上で点Qに動かしても、見ている弧ABは変わらない。中心角が同じなので、円周角も同じ。"
+    ],
+    "k": [
+     "円周角も同じ"
+    ],
+    "g": {
+     "a": "同じ弧ABを、円周の上の点PとQから見た図。どちらも50°",
+     "h": 214,
+     "s": "<circle cx=\"170\" cy=\"112\" r=\"88\"/><path class=\"r\" d=\"M102.6 168.6L132.8 32.2L237.4 168.6\"/><path class=\"bl\" d=\"M102.6 168.6L226.6 44.6L237.4 168.6\"/><text x=\"141.0\" y=\"74.3\" text-anchor=\"middle\">50°</text><text x=\"212.9\" y=\"87.2\" text-anchor=\"middle\">50°</text><text x=\"91.8\" y=\"182.6\" text-anchor=\"middle\">A</text><text x=\"248.2\" y=\"182.6\" text-anchor=\"middle\">B</text><text x=\"126.9\" y=\"24.5\" text-anchor=\"middle\">P</text><text x=\"235.6\" y=\"38.8\" text-anchor=\"middle\">Q</text>"
+    }
+   },
+   {
+    "h": "直径を見つけたら、90°",
+    "p": [
+     "ABが直径なら、中心角は180°。円周角はその半分で90°。",
+     "だから図の三角形ABCは、Cが直角の直角三角形。Aが35°なら、xも分かる。"
+    ],
+    "k": [
+     "円周角はその半分で90°"
+    ],
+    "g": {
+     "a": "直径ABと円周の上の点C。Aの角は35°、Bの角はx、Cは直角",
+     "h": 208,
+     "s": "<circle cx=\"170\" cy=\"112\" r=\"88\"/><path class=\"b\" d=\"M82.0 112.0L200.1 29.3L258.0 112.0Z\"/><path class=\"r\" d=\"M189.4 36.8L196.9 47.4L207.6 40.0\"/><text x=\"120.1\" y=\"105.0\" text-anchor=\"middle\">35°</text><text x=\"231.4\" y=\"103.1\" text-anchor=\"middle\" class=\"rt\">x</text><circle class=\"rk\" cx=\"170.0\" cy=\"112.0\" r=\"4\"/><text x=\"170.0\" y=\"134.0\" text-anchor=\"middle\">O</text><text x=\"67.9\" y=\"117.0\" text-anchor=\"middle\">A</text><text x=\"272.1\" y=\"117.0\" text-anchor=\"middle\">B</text><text x=\"204.9\" y=\"21.1\" text-anchor=\"middle\">C</text>"
+    },
+    "f": [
+     "x＝180°−90°−35°",
+     "x＝55°"
+    ]
+   },
+   {
+    "h": "入試では、ここを聞かれる",
+    "p": [
+     "中心Oのある図では、半径でできる二等辺三角形をさがす。図では、OAとOBが等しいので、三角形OABの角は25°、25°、130°。",
+     "xは130°の半分。2倍と半分を、逆にしない。"
+    ],
+    "k": [
+     "半径でできる二等辺三角形",
+     "2倍と半分を、逆にしない"
+    ],
+    "g": {
+     "a": "中心Oと円周の上の3点A、B、C。角OABは25°、角ACBはx",
+     "h": 204,
+     "s": "<circle cx=\"170\" cy=\"108\" r=\"88\"/><path d=\"M90.2 145.2L154.7 21.3L249.8 145.2\"/><path d=\"M90.2 145.2L249.8 145.2\"/><path class=\"bl\" d=\"M90.2 145.2L170.0 108.0L249.8 145.2\"/><text x=\"135.2\" y=\"140.2\" text-anchor=\"middle\">25°</text><text x=\"157.7\" y=\"60.2\" text-anchor=\"middle\" class=\"rt\">x</text><text x=\"170.0\" y=\"98.0\" text-anchor=\"middle\">O</text><text x=\"77.5\" y=\"156.1\" text-anchor=\"middle\">A</text><text x=\"262.5\" y=\"156.1\" text-anchor=\"middle\">B</text><text x=\"152.3\" y=\"12.5\" text-anchor=\"middle\">C</text>"
+    },
+    "f": [
+     "∠AOB＝180°−25°×2",
+     "∠AOB＝130°",
+     "x＝130°÷2",
+     "x＝65°"
+    ]
+   }
+  ],
+  "q": []
+ },
+ {
+  "id": "km06",
+  "s": "m",
+  "u": "関数",
+  "v": 1,
+  "t": "動く点の問題は、場面を分ける",
+  "st": [
+   {
+    "h": "何が動いて、何が動かない？",
+    "p": [
+     "縦4cm、横6cmの長方形ABCD。点PがAを出て、B、Cを通ってDまで、毎秒1cmで進む。x秒後の三角形APDの面積をycm²とする。",
+     "底辺ADは、ずっと6cm。変わるのは、高さだけ。"
+    ],
+    "k": [
+     "変わるのは、高さだけ"
+    ],
+    "g": {
+     "a": "長方形ABCD。点Pは辺ABの上にあり、三角形APDに色がついている",
+     "h": 164,
+     "s": "<path style=\"fill:var(--mark);stroke:none\" d=\"M92 34L92.0 93.8L248 34Z\"/><path d=\"M92.0 34.0L92.0 138.0L248.0 138.0L248.0 34.0Z\"/><path class=\"r\" d=\"M92.0 34.0L92.0 93.8L248.0 34.0\"/><circle class=\"rk\" cx=\"92.0\" cy=\"93.8\" r=\"4\"/><text x=\"82.0\" y=\"30.0\" text-anchor=\"middle\">A</text><text x=\"80.0\" y=\"152.0\" text-anchor=\"middle\">B</text><text x=\"260.0\" y=\"152.0\" text-anchor=\"middle\">C</text><text x=\"260.0\" y=\"30.0\" text-anchor=\"middle\">D</text><text x=\"170.0\" y=\"24.0\" text-anchor=\"middle\" class=\"s\">6cm</text><text x=\"78.0\" y=\"99.8\" text-anchor=\"middle\" class=\"rt\">P</text><text x=\"258.0\" y=\"91.0\" text-anchor=\"start\" class=\"s\">4cm</text>"
+    }
+   },
+   {
+    "h": "場面1：AB上では、増える",
+    "p": [
+     "Pが辺ABの上にあるとき、高さはAP。毎秒1cmで進むので、x秒後の高さはxcm。",
+     "AからBまでは4cmだから、この式が使えるのは、xが0から4まで。"
+    ],
+    "k": [
+     "高さはxcm",
+     "xが0から4まで"
+    ],
+    "f": [
+     "y＝6×x÷2",
+     "y＝3x"
+    ]
+   },
+   {
+    "h": "場面2：BC上では、変わらない",
+    "p": [
+     "Pが辺BCの上にあるとき、高さはずっと4cm。だから面積も12cm²のまま。",
+     "BからCまでは6cmなので、xが4から10まで。"
+    ],
+    "k": [
+     "高さはずっと4cm",
+     "xが4から10まで"
+    ],
+    "g": {
+     "a": "点Pが辺BCの上にあるときの三角形APD。高さは4cm",
+     "h": 172,
+     "s": "<path style=\"fill:var(--mark);stroke:none\" d=\"M92 34L177.8 138.0L248 34Z\"/><path d=\"M92.0 34.0L92.0 138.0L248.0 138.0L248.0 34.0Z\"/><path class=\"r\" d=\"M92.0 34.0L177.8 138.0L248.0 34.0\"/><circle class=\"rk\" cx=\"177.8\" cy=\"138.0\" r=\"4\"/><text x=\"82.0\" y=\"30.0\" text-anchor=\"middle\">A</text><text x=\"80.0\" y=\"152.0\" text-anchor=\"middle\">B</text><text x=\"260.0\" y=\"152.0\" text-anchor=\"middle\">C</text><text x=\"260.0\" y=\"30.0\" text-anchor=\"middle\">D</text><text x=\"170.0\" y=\"24.0\" text-anchor=\"middle\" class=\"s\">6cm</text><text x=\"177.8\" y=\"162.0\" text-anchor=\"middle\" class=\"rt\">P</text><text x=\"82.0\" y=\"91.0\" text-anchor=\"end\" class=\"s\">4cm</text>"
+    },
+    "f": [
+     "y＝6×4÷2",
+     "y＝12"
+    ]
+   },
+   {
+    "h": "場面3：CD上では、減る",
+    "p": [
+     "Pが辺CDの上にあるとき、高さはDP。AからDまでの道のりは14cmで、xcm進んだから、残りは14−x。",
+     "3つの場面をつなぐと、グラフができる。"
+    ],
+    "k": [
+     "残りは14−x"
+    ],
+    "f": [
+     "y＝6×(14−x)÷2",
+     "y＝−3x＋42"
+    ],
+    "g": {
+     "a": "面積のグラフ。0から4秒は右上がり、4から10秒は12で水平、10から14秒は右下がり",
+     "h": 194,
+     "s": "<path class=\"g\" d=\"M86.0 170.0L86.0 27.0\"/><path class=\"g\" d=\"M120.0 170.0L120.0 27.0\"/><path class=\"g\" d=\"M154.0 170.0L154.0 27.0\"/><path class=\"g\" d=\"M188.0 170.0L188.0 27.0\"/><path class=\"g\" d=\"M222.0 170.0L222.0 27.0\"/><path class=\"g\" d=\"M256.0 170.0L256.0 27.0\"/><path class=\"g\" d=\"M290.0 170.0L290.0 27.0\"/><path class=\"g\" d=\"M52.0 137.0L300.2 137.0\"/><path class=\"g\" d=\"M52.0 104.0L300.2 104.0\"/><path class=\"g\" d=\"M52.0 71.0L300.2 71.0\"/><path class=\"g\" d=\"M52.0 38.0L300.2 38.0\"/><path d=\"M52 170H311m-6-4l6 4l-6 4M52 170V16m-4 6l4-6l4 6\"/><path class=\"bl\" d=\"M52.0 170.0L120.0 38.0L222.0 38.0L290.0 170.0\"/><text x=\"323.0\" y=\"175.0\" text-anchor=\"middle\">x</text><text x=\"40.0\" y=\"22.0\" text-anchor=\"middle\">y</text><text x=\"44.0\" y=\"184.0\" text-anchor=\"middle\" class=\"s\">O</text><text x=\"120.0\" y=\"187.0\" text-anchor=\"middle\" class=\"s\">4</text><text x=\"222.0\" y=\"187.0\" text-anchor=\"middle\" class=\"s\">10</text><text x=\"290.0\" y=\"187.0\" text-anchor=\"middle\" class=\"s\">14</text><text x=\"44.0\" y=\"43.0\" text-anchor=\"end\" class=\"s\">12</text><text x=\"70.7\" y=\"71.0\" text-anchor=\"middle\" class=\"s\">AB上</text><text x=\"171.0\" y=\"30.0\" text-anchor=\"middle\" class=\"s\">BC上</text><text x=\"281.5\" y=\"71.0\" text-anchor=\"middle\" class=\"s\">CD上</text>"
+    }
+   },
+   {
+    "h": "入試では、ここを聞かれる",
+    "p": [
+     "「面積が6cm²になるのは何秒後？」なら、グラフでyが6の所を見る。3x＝6から2秒後、−3x＋42＝6から12秒後。答えは2つある。",
+     "点が毎秒2cmなら、x秒で進むのは2xcm。速さを先に見る。"
+    ],
+    "k": [
+     "答えは2つある",
+     "速さを先に見る"
+    ],
+    "g": {
+     "a": "面積のグラフで、yが6になるのはxが2と12のとき",
+     "h": 194,
+     "s": "<path class=\"g\" d=\"M86.0 170.0L86.0 27.0\"/><path class=\"g\" d=\"M120.0 170.0L120.0 27.0\"/><path class=\"g\" d=\"M154.0 170.0L154.0 27.0\"/><path class=\"g\" d=\"M188.0 170.0L188.0 27.0\"/><path class=\"g\" d=\"M222.0 170.0L222.0 27.0\"/><path class=\"g\" d=\"M256.0 170.0L256.0 27.0\"/><path class=\"g\" d=\"M290.0 170.0L290.0 27.0\"/><path class=\"g\" d=\"M52.0 137.0L300.2 137.0\"/><path class=\"g\" d=\"M52.0 104.0L300.2 104.0\"/><path class=\"g\" d=\"M52.0 71.0L300.2 71.0\"/><path class=\"g\" d=\"M52.0 38.0L300.2 38.0\"/><path d=\"M52 170H311m-6-4l6 4l-6 4M52 170V16m-4 6l4-6l4 6\"/><path class=\"bl\" d=\"M52.0 170.0L120.0 38.0L222.0 38.0L290.0 170.0\"/><text x=\"323.0\" y=\"175.0\" text-anchor=\"middle\">x</text><text x=\"40.0\" y=\"22.0\" text-anchor=\"middle\">y</text><text x=\"44.0\" y=\"184.0\" text-anchor=\"middle\" class=\"s\">O</text><text x=\"86.0\" y=\"187.0\" text-anchor=\"middle\" class=\"s\">2</text><text x=\"256.0\" y=\"187.0\" text-anchor=\"middle\" class=\"s\">12</text><text x=\"290.0\" y=\"187.0\" text-anchor=\"middle\" class=\"s\">14</text><text x=\"44.0\" y=\"43.0\" text-anchor=\"end\" class=\"s\">12</text><path class=\"d\" d=\"M52.0 104.0L256.0 104.0\"/><circle class=\"rk\" cx=\"86.0\" cy=\"104.0\" r=\"4\"/><path class=\"d\" d=\"M86.0 104.0L86.0 170.0\"/><circle class=\"rk\" cx=\"256.0\" cy=\"104.0\" r=\"4\"/><path class=\"d\" d=\"M256.0 104.0L256.0 170.0\"/><text x=\"44.0\" y=\"109.0\" text-anchor=\"end\" class=\"s\">6</text>"
+    }
+   }
+  ],
+  "q": []
+ },
+ {
+  "id": "km07",
+  "s": "m",
+  "u": "データの活用",
+  "v": 1,
+  "t": "確率は、全部を書き出して数える",
+  "st": [
+   {
+    "h": "確率は「全部のうち、いくつ」",
+    "p": [
+     "さいころを1つ投げる。目の出方は6通りで、どれも同じくらい出やすい。このうち、5以上の目は5と6の2通り。",
+     "だから、5以上の目が出る確率は、6通りのうちの2通り。約分して答える。"
+    ],
+    "k": [
+     "6通りのうちの2通り"
+    ],
+    "f": [
+     "2/6＝1/3"
+    ]
+   },
+   {
+    "h": "さいころ2つは、36通り",
+    "p": [
+     "大小2つのさいころでは、大の目が1のとき、小の目は1から6の6通り。大の目が2でも6通り。全部で6×6の36通りになる。",
+     "色のマスは「大1・小2」と「大2・小1」。別の出方なので、2通りと数える。"
+    ],
+    "k": [
+     "6×6の36通り",
+     "2通りと数える"
+    ],
+    "g": {
+     "a": "たてに大のさいころ、横に小のさいころの目を並べた表。大1小2と、大2小1のマスに色がついている",
+     "h": 232,
+     "s": "<rect x=\"122\" y=\"46\" width=\"30\" height=\"30\" style=\"fill:var(--mark);stroke:none\"/><rect x=\"92\" y=\"76\" width=\"30\" height=\"30\" style=\"fill:var(--mark);stroke:none\"/><path d=\"M92 46H272\" class=\"g\"/><path d=\"M92 46V226\" class=\"g\"/><path d=\"M92 76H272\" class=\"g\"/><path d=\"M122 46V226\" class=\"g\"/><path d=\"M92 106H272\" class=\"g\"/><path d=\"M152 46V226\" class=\"g\"/><path d=\"M92 136H272\" class=\"g\"/><path d=\"M182 46V226\" class=\"g\"/><path d=\"M92 166H272\" class=\"g\"/><path d=\"M212 46V226\" class=\"g\"/><path d=\"M92 196H272\" class=\"g\"/><path d=\"M242 46V226\" class=\"g\"/><path d=\"M92 226H272\" class=\"g\"/><path d=\"M272 46V226\" class=\"g\"/><text x=\"107\" y=\"39\" text-anchor=\"middle\">1</text><text x=\"79\" y=\"66\" text-anchor=\"middle\">1</text><text x=\"137\" y=\"39\" text-anchor=\"middle\">2</text><text x=\"79\" y=\"96\" text-anchor=\"middle\">2</text><text x=\"167\" y=\"39\" text-anchor=\"middle\">3</text><text x=\"79\" y=\"126\" text-anchor=\"middle\">3</text><text x=\"197\" y=\"39\" text-anchor=\"middle\">4</text><text x=\"79\" y=\"156\" text-anchor=\"middle\">4</text><text x=\"227\" y=\"39\" text-anchor=\"middle\">5</text><text x=\"79\" y=\"186\" text-anchor=\"middle\">5</text><text x=\"257\" y=\"39\" text-anchor=\"middle\">6</text><text x=\"79\" y=\"216\" text-anchor=\"middle\">6</text><path d=\"M92 46H272V226H92Z\"/><text x=\"182\" y=\"16\" text-anchor=\"middle\" class=\"s\">小のさいころ</text><text x=\"38\" y=\"132\" text-anchor=\"middle\" class=\"s\">大の</text><text x=\"38\" y=\"149\" text-anchor=\"middle\" class=\"s\">さいころ</text>"
+    }
+   },
+   {
+    "h": "マスに和を書けば、数えるだけ",
+    "p": [
+     "目の和が9以上になる確率は？ 同じ表に和を書きこむ。9以上のマスは10個ある。",
+     "表なら、もれも重なりもない。"
+    ],
+    "k": [
+     "9以上のマスは10個",
+     "もれも重なりもない"
+    ],
+    "g": {
+     "a": "2つのさいころの目の和の表。9以上の10マスに色がついている",
+     "h": 232,
+     "s": "<rect x=\"242\" y=\"106\" width=\"30\" height=\"30\" style=\"fill:var(--mark);stroke:none\"/><rect x=\"212\" y=\"136\" width=\"30\" height=\"30\" style=\"fill:var(--mark);stroke:none\"/><rect x=\"242\" y=\"136\" width=\"30\" height=\"30\" style=\"fill:var(--mark);stroke:none\"/><rect x=\"182\" y=\"166\" width=\"30\" height=\"30\" style=\"fill:var(--mark);stroke:none\"/><rect x=\"212\" y=\"166\" width=\"30\" height=\"30\" style=\"fill:var(--mark);stroke:none\"/><rect x=\"242\" y=\"166\" width=\"30\" height=\"30\" style=\"fill:var(--mark);stroke:none\"/><rect x=\"152\" y=\"196\" width=\"30\" height=\"30\" style=\"fill:var(--mark);stroke:none\"/><rect x=\"182\" y=\"196\" width=\"30\" height=\"30\" style=\"fill:var(--mark);stroke:none\"/><rect x=\"212\" y=\"196\" width=\"30\" height=\"30\" style=\"fill:var(--mark);stroke:none\"/><rect x=\"242\" y=\"196\" width=\"30\" height=\"30\" style=\"fill:var(--mark);stroke:none\"/><path d=\"M92 46H272\" class=\"g\"/><path d=\"M92 46V226\" class=\"g\"/><path d=\"M92 76H272\" class=\"g\"/><path d=\"M122 46V226\" class=\"g\"/><path d=\"M92 106H272\" class=\"g\"/><path d=\"M152 46V226\" class=\"g\"/><path d=\"M92 136H272\" class=\"g\"/><path d=\"M182 46V226\" class=\"g\"/><path d=\"M92 166H272\" class=\"g\"/><path d=\"M212 46V226\" class=\"g\"/><path d=\"M92 196H272\" class=\"g\"/><path d=\"M242 46V226\" class=\"g\"/><path d=\"M92 226H272\" class=\"g\"/><path d=\"M272 46V226\" class=\"g\"/><text x=\"107\" y=\"39\" text-anchor=\"middle\">1</text><text x=\"79\" y=\"66\" text-anchor=\"middle\">1</text><text x=\"137\" y=\"39\" text-anchor=\"middle\">2</text><text x=\"79\" y=\"96\" text-anchor=\"middle\">2</text><text x=\"167\" y=\"39\" text-anchor=\"middle\">3</text><text x=\"79\" y=\"126\" text-anchor=\"middle\">3</text><text x=\"197\" y=\"39\" text-anchor=\"middle\">4</text><text x=\"79\" y=\"156\" text-anchor=\"middle\">4</text><text x=\"227\" y=\"39\" text-anchor=\"middle\">5</text><text x=\"79\" y=\"186\" text-anchor=\"middle\">5</text><text x=\"257\" y=\"39\" text-anchor=\"middle\">6</text><text x=\"79\" y=\"216\" text-anchor=\"middle\">6</text><text x=\"107\" y=\"66\" text-anchor=\"middle\" class=\"s\">2</text><text x=\"137\" y=\"66\" text-anchor=\"middle\" class=\"s\">3</text><text x=\"167\" y=\"66\" text-anchor=\"middle\" class=\"s\">4</text><text x=\"197\" y=\"66\" text-anchor=\"middle\" class=\"s\">5</text><text x=\"227\" y=\"66\" text-anchor=\"middle\" class=\"s\">6</text><text x=\"257\" y=\"66\" text-anchor=\"middle\" class=\"s\">7</text><text x=\"107\" y=\"96\" text-anchor=\"middle\" class=\"s\">3</text><text x=\"137\" y=\"96\" text-anchor=\"middle\" class=\"s\">4</text><text x=\"167\" y=\"96\" text-anchor=\"middle\" class=\"s\">5</text><text x=\"197\" y=\"96\" text-anchor=\"middle\" class=\"s\">6</text><text x=\"227\" y=\"96\" text-anchor=\"middle\" class=\"s\">7</text><text x=\"257\" y=\"96\" text-anchor=\"middle\" class=\"s\">8</text><text x=\"107\" y=\"126\" text-anchor=\"middle\" class=\"s\">4</text><text x=\"137\" y=\"126\" text-anchor=\"middle\" class=\"s\">5</text><text x=\"167\" y=\"126\" text-anchor=\"middle\" class=\"s\">6</text><text x=\"197\" y=\"126\" text-anchor=\"middle\" class=\"s\">7</text><text x=\"227\" y=\"126\" text-anchor=\"middle\" class=\"s\">8</text><text x=\"257\" y=\"126\" text-anchor=\"middle\" class=\"s\">9</text><text x=\"107\" y=\"156\" text-anchor=\"middle\" class=\"s\">5</text><text x=\"137\" y=\"156\" text-anchor=\"middle\" class=\"s\">6</text><text x=\"167\" y=\"156\" text-anchor=\"middle\" class=\"s\">7</text><text x=\"197\" y=\"156\" text-anchor=\"middle\" class=\"s\">8</text><text x=\"227\" y=\"156\" text-anchor=\"middle\" class=\"s\">9</text><text x=\"257\" y=\"156\" text-anchor=\"middle\" class=\"s\">10</text><text x=\"107\" y=\"186\" text-anchor=\"middle\" class=\"s\">6</text><text x=\"137\" y=\"186\" text-anchor=\"middle\" class=\"s\">7</text><text x=\"167\" y=\"186\" text-anchor=\"middle\" class=\"s\">8</text><text x=\"197\" y=\"186\" text-anchor=\"middle\" class=\"s\">9</text><text x=\"227\" y=\"186\" text-anchor=\"middle\" class=\"s\">10</text><text x=\"257\" y=\"186\" text-anchor=\"middle\" class=\"s\">11</text><text x=\"107\" y=\"216\" text-anchor=\"middle\" class=\"s\">7</text><text x=\"137\" y=\"216\" text-anchor=\"middle\" class=\"s\">8</text><text x=\"167\" y=\"216\" text-anchor=\"middle\" class=\"s\">9</text><text x=\"197\" y=\"216\" text-anchor=\"middle\" class=\"s\">10</text><text x=\"227\" y=\"216\" text-anchor=\"middle\" class=\"s\">11</text><text x=\"257\" y=\"216\" text-anchor=\"middle\" class=\"s\">12</text><path d=\"M92 46H272V226H92Z\"/><text x=\"182\" y=\"16\" text-anchor=\"middle\" class=\"s\">小のさいころ</text><text x=\"38\" y=\"132\" text-anchor=\"middle\" class=\"s\">大の</text><text x=\"38\" y=\"149\" text-anchor=\"middle\" class=\"s\">さいころ</text>"
+    },
+    "f": [
+     "10/36＝5/18"
+    ]
+   },
+   {
+    "h": "2個を取り出すときは、樹形図",
+    "p": [
+     "赤玉2個と白玉3個から、同時に2個取り出す。同じ色でも別の玉なので、番号をつける。",
+     "「赤1と白1」と「白1と赤1」は同じ取り出し方だから、前にもどらず書く。全部で10通り。色がちがうのは○の6通り。"
+    ],
+    "k": [
+     "番号をつける",
+     "全部で10通り"
+    ],
+    "g": {
+     "a": "赤1、赤2、白1、白2、白3から2個を選ぶ樹形図。10本の枝のうち、色がちがう6本に丸がついている",
+     "h": 266,
+     "s": "<text x=\"96\" y=\"55.5\" text-anchor=\"middle\">赤1</text><path d=\"M116 50.5L186 16\"/><text x=\"208\" y=\"21\" text-anchor=\"middle\">赤2</text><path d=\"M116 50.5L186 39\" class=\"r\"/><text x=\"208\" y=\"44\" text-anchor=\"middle\">白1</text><text x=\"240\" y=\"45\" text-anchor=\"middle\">○</text><path d=\"M116 50.5L186 62\" class=\"r\"/><text x=\"208\" y=\"67\" text-anchor=\"middle\">白2</text><text x=\"240\" y=\"68\" text-anchor=\"middle\">○</text><path d=\"M116 50.5L186 85\" class=\"r\"/><text x=\"208\" y=\"90\" text-anchor=\"middle\">白3</text><text x=\"240\" y=\"91\" text-anchor=\"middle\">○</text><text x=\"96\" y=\"144\" text-anchor=\"middle\">赤2</text><path d=\"M116 139L186 116\" class=\"r\"/><text x=\"208\" y=\"121\" text-anchor=\"middle\">白1</text><text x=\"240\" y=\"122\" text-anchor=\"middle\">○</text><path d=\"M116 139L186 139\" class=\"r\"/><text x=\"208\" y=\"144\" text-anchor=\"middle\">白2</text><text x=\"240\" y=\"145\" text-anchor=\"middle\">○</text><path d=\"M116 139L186 162\" class=\"r\"/><text x=\"208\" y=\"167\" text-anchor=\"middle\">白3</text><text x=\"240\" y=\"168\" text-anchor=\"middle\">○</text><text x=\"96\" y=\"209.5\" text-anchor=\"middle\">白1</text><path d=\"M116 204.5L186 193\"/><text x=\"208\" y=\"198\" text-anchor=\"middle\">白2</text><path d=\"M116 204.5L186 216\"/><text x=\"208\" y=\"221\" text-anchor=\"middle\">白3</text><text x=\"96\" y=\"252\" text-anchor=\"middle\">白2</text><path d=\"M116 247L186 247\"/><text x=\"208\" y=\"252\" text-anchor=\"middle\">白3</text>"
+    },
+    "f": [
+     "6/10＝3/5"
+    ]
+   },
+   {
+    "h": "入試では、ここを聞かれる",
+    "p": [
+     "「少なくとも1個は赤」なら、反対の「2個とも白」を数えると速い。上の図では3通りなので、1から引く。",
+     "取り出した玉を「もどす」なら、2回目も5個から選ぶ。全部の数は5×5の25通りに変わる。問題文の「同時に」「もどす」を見落とさない。"
+    ],
+    "k": [
+     "1から引く",
+     "「同時に」「もどす」を見落とさない"
+    ],
+    "f": [
+     "1−3/10＝7/10"
+    ]
+   }
+  ],
+  "q": []
+ },
+ {
+  "id": "km08",
+  "s": "m",
+  "u": "図形",
+  "v": 1,
+  "t": "立体の体積は、底面と高さをさがす",
+  "st": [
+   {
+    "h": "柱は、底面積×高さ",
+    "p": [
+     "底面が1辺6cmの正方形で、高さが4cmの四角柱。底面と同じ形が、高さの分だけ積み重なったものと考える。",
+     "底面積は6×6で36cm²。それに高さの4cmをかける。体積の単位はcm³。"
+    ],
+    "k": [
+     "底面積",
+     "高さの4cmをかける"
+    ],
+    "g": {
+     "a": "底面が1辺6cmの正方形、高さ4cmの四角柱",
+     "h": 190,
+     "s": "<path d=\"M70 158H200V71H70Z\"/><path d=\"M200 158L262 112V25L200 71M262 25H132L70 71\"/><path d=\"M70 158L132 112H262M132 112V25\" class=\"d\"/><text x=\"135\" y=\"178\" text-anchor=\"middle\" class=\"s\">6cm</text><text x=\"240\" y=\"152\" text-anchor=\"start\" class=\"s\">6cm</text><text x=\"272\" y=\"74\" text-anchor=\"start\">4cm</text>"
+    },
+    "f": [
+     "V＝36×4",
+     "V＝144"
+    ]
+   },
+   {
+    "h": "とがった立体は、その3分の1",
+    "p": [
+     "底面と高さが同じなら、角すいの体積は、角柱のちょうど3分の1。円すいと円柱でも同じ。",
+     "図の正四角すいの体積は、さっきの144cm³を3で割って48cm³。"
+    ],
+    "k": [
+     "ちょうど3分の1"
+    ],
+    "g": {
+     "a": "底面が1辺6cmの正方形、高さOHが4cmの正四角すい",
+     "h": 190,
+     "s": "<path d=\"M166 24L70 158M166 24L200 158M166 24L262 112M70 158L200 158M200 158L262 112\"/><path d=\"M166 24L132 112M132 112L70 158M132 112L262 112\" class=\"d\"/><path d=\"M166 24L166 135\" class=\"r\"/><text x=\"166\" y=\"16\" text-anchor=\"middle\">O</text><text x=\"154\" y=\"142\" text-anchor=\"middle\">H</text><text x=\"170\" y=\"149\" text-anchor=\"start\" class=\"s\">4cm</text><text x=\"135\" y=\"178\" text-anchor=\"middle\" class=\"s\">6cm</text><text x=\"266\" y=\"148\" text-anchor=\"start\" class=\"s\">6cm</text>"
+    },
+    "f": [
+     "V＝1/3×36×4",
+     "V＝48"
+    ]
+   },
+   {
+    "h": "高さは、中の直角三角形で出す",
+    "p": [
+     "高さが書かれていないときは、立体の中に直角三角形をさがす。Hは底面の真ん中、Mは辺の真ん中なので、HMは6cmの半分で3cm。",
+     "OMが5cmなら、三平方の定理で高さOHが分かる。"
+    ],
+    "k": [
+     "中に直角三角形をさがす",
+     "3cm"
+    ],
+    "g": {
+     "a": "正四角すいの中の直角三角形OHM。OMが5cm、HMが3cm、OHはx",
+     "h": 190,
+     "s": "<path d=\"M166 24L166 135L231 135Z\" style=\"fill:var(--mark);stroke:none\"/><path d=\"M166 24L70 158M166 24L200 158M166 24L262 112M70 158L200 158M200 158L262 112\"/><path d=\"M166 24L132 112M132 112L70 158M132 112L262 112\" class=\"d\"/><path d=\"M166 24L166 135\" class=\"r\"/><path d=\"M166 24L231 135M166 135L231 135\" class=\"bl\"/><path d=\"M166 125l9 -1v10\"/><text x=\"243\" y=\"147\" text-anchor=\"middle\">M</text><rect x=\"185\" y=\"70\" width=\"30\" height=\"17\" class=\"p\" style=\"stroke:none\"/><text x=\"200\" y=\"83\" text-anchor=\"middle\" class=\"s\">5cm</text><text x=\"180\" y=\"151\" text-anchor=\"middle\" class=\"s\">3cm</text><rect x=\"144\" y=\"76\" width=\"17\" height=\"20\" class=\"p\" style=\"stroke:none\"/><text x=\"166\" y=\"16\" text-anchor=\"middle\">O</text><text x=\"154\" y=\"142\" text-anchor=\"middle\">H</text><text x=\"159\" y=\"92\" text-anchor=\"end\" class=\"rt\">x</text><text x=\"135\" y=\"178\" text-anchor=\"middle\" class=\"s\">6cm</text><text x=\"266\" y=\"148\" text-anchor=\"start\" class=\"s\"></text>"
+    },
+    "f": [
+     "x²＝5²−3²",
+     "x²＝16",
+     "x＝4"
+    ]
+   },
+   {
+    "h": "表面積は、開いて考える",
+    "p": [
+     "同じ正四角すいを開くと、正方形が1つと、同じ三角形が4つ。三角形の底辺は6cm、高さは、さっきのOMで5cm。",
+     "三角形1つは6×5÷2で15cm²。全部たすと表面積になる。"
+    ],
+    "k": [
+     "正方形が1つと、同じ三角形が4つ"
+    ],
+    "g": {
+     "a": "正四角すいの展開図。1辺6cmの正方形のまわりに、高さ5cmの三角形が4つ",
+     "h": 174,
+     "s": "<rect x=\"141.2\" y=\"58\" width=\"57.6\" height=\"57.6\" style=\"fill:var(--mark);stroke:none\"/><rect x=\"141.2\" y=\"58\" width=\"57.6\" height=\"57.6\"/><path d=\"M141.2 58L170 10L198.8 58M141.2 115.6L170 163.6L198.8 115.6M141.2 58L93.2 86.8L141.2 115.6M198.8 58L246.8 86.8L198.8 115.6\"/><path d=\"M198.8 86.8H246.8\" class=\"bl d\"/><text x=\"170\" y=\"91.8\" text-anchor=\"middle\" class=\"s\">6cm</text><text x=\"254.8\" y=\"91.8\" text-anchor=\"start\" class=\"s\">5cm</text>"
+    },
+    "f": [
+     "S＝36＋15×4",
+     "S＝96"
+    ]
+   },
+   {
+    "h": "入試では、ここを聞かれる",
+    "p": [
+     "直角三角形を1回転させた円すいも、見方は同じ。底面の半径3cm、ななめの線5cmなら、高さは三平方の定理で4cm。",
+     "まちがえやすいのは2つ。ななめの5cmを高さにしない。「3分の1」をわすれない。"
+    ],
+    "k": [
+     "ななめの5cmを高さにしない",
+     "「3分の1」をわすれない"
+    ],
+    "g": {
+     "a": "底面の半径3cm、高さ4cm、ななめの線5cmの円すい",
+     "h": 182,
+     "s": "<ellipse cx=\"150\" cy=\"150\" rx=\"78\" ry=\"20\"/><path d=\"M72 150L150 32L228 150\"/><path d=\"M150 32V150\" class=\"r\"/><path d=\"M150 150H228\" class=\"bl\"/><path d=\"M150 140h9v10\"/><text x=\"143\" y=\"104\" text-anchor=\"end\">4cm</text><text x=\"178\" y=\"144\" text-anchor=\"middle\" class=\"s\">3cm</text><text x=\"200\" y=\"86\" text-anchor=\"start\">5cm</text>"
+    },
+    "f": [
+     "V＝1/3×π×3²×4",
+     "V＝12π"
+    ]
+   }
+  ],
+  "q": []
+ },
+ {
+  "id": "km09",
+  "s": "m",
+  "u": "数と式",
+  "v": 1,
+  "t": "√の計算は、中の数をそろえる",
+  "st": [
+   {
+    "h": "√5は、2乗すると5になる数",
+    "p": [
+     "面積が4の正方形の1辺は2、9なら3。では、5なら？ ぴったりの整数がないので、√5と書く。2より大きく、3より小さい。",
+     "√5も−√5も、2乗すると5。この2つを、5の平方根という。"
+    ],
+    "k": [
+     "2乗すると5"
+    ],
+    "g": {
+     "a": "面積4、5、9の正方形。1辺は2、√5、3",
+     "h": 142,
+     "s": "<rect x=\"28\" y=\"58\" width=\"52\" height=\"52\" class=\"p\"/><text x=\"54\" y=\"89\" text-anchor=\"middle\" class=\"s\">面積4</text><text x=\"54\" y=\"131\" text-anchor=\"middle\" class=\"s\">1辺 2</text><rect x=\"124\" y=\"51.8622\" width=\"58.1378\" height=\"58.1378\" class=\"p r\"/><text x=\"153.069\" y=\"85.9311\" text-anchor=\"middle\" class=\"s\">面積5</text><text x=\"141.069\" y=\"131\" text-anchor=\"middle\" class=\"s\">1辺</text><path d=\"M160.069 126l3 -1l4 7l5 -14h11\"/><text x=\"177.069\" y=\"132\" text-anchor=\"middle\">5</text><rect x=\"226.138\" y=\"32\" width=\"78\" height=\"78\" class=\"p\"/><text x=\"265.138\" y=\"76\" text-anchor=\"middle\" class=\"s\">面積9</text><text x=\"265.138\" y=\"131\" text-anchor=\"middle\" class=\"s\">1辺 3</text>"
+    }
+   },
+   {
+    "h": "2乗の数は、√の外に出せる",
+    "p": [
+     "√12を、かけ算に分ける。12は4×3で、4は2の2乗。√の中の2乗は、2になって外に出る。",
+     "出せるのは、かけ算の形のときだけ。中の数は、できるだけ小さくする。"
+    ],
+    "k": [
+     "√の中の2乗は、2になって外に出る"
+    ],
+    "f": [
+     "√12＝√(4×3)",
+     "√12＝√(2²×3)",
+     "√12＝2√3"
+    ]
+   },
+   {
+    "h": "たし算は、同じ√どうしだけ",
+    "p": [
+     "2xと3xをたすと5x。√も同じで、中の数が同じものだけをまとめる。√12＋√27は、そのままではたせない。まず中を小さくすると、どちらも√3になる。",
+     "√2＋√3は√5ではない。約1.41と約1.73をたすと、約3.14。√5は約2.24。"
+    ],
+    "k": [
+     "中の数が同じもの",
+     "√2＋√3は√5ではない"
+    ],
+    "f": [
+     "√12＋√27＝2√3＋3√3",
+     "√12＋√27＝5√3"
+    ]
+   },
+   {
+    "h": "分母の√は、かけて消す",
+    "p": [
+     "6/√3は、分母と分子の両方に√3をかける。√3×√3は3なので、分母が整数になる。これを分母の有理化という。",
+     "すると、√12との計算もできる。√12は2√3だから、2√3＋2√3で4√3。"
+    ],
+    "k": [
+     "分母と分子の両方に√3をかける"
+    ],
+    "f": [
+     "6/√3＝(6√3)/3",
+     "6/√3＝2√3",
+     "√12＋6/√3＝4√3"
+    ]
+   },
+   {
+    "h": "入試では、ここを聞かれる",
+    "p": [
+     "x＝√5＋2、y＝√5−2のとき、x²−y²の値は？ すぐ代入せず、先に因数分解すると速い。x＋yは2√5、x−yは4になる。",
+     "(√5＋2)²を、5＋4で9としない。乗法公式どおり真ん中の4√5も入れて、9＋4√5になる。"
+    ],
+    "k": [
+     "先に因数分解",
+     "真ん中の4√5も入れて"
+    ],
+    "f": [
+     "x²−y²＝(x＋y)(x−y)",
+     "x²−y²＝2√5×4",
+     "x²−y²＝8√5"
+    ]
+   }
+  ],
+  "q": []
+ },
+ {
+  "id": "kr07",
+  "s": "r",
+  "u": "物理",
+  "v": 1,
+  "t": "台車が、斜面でどんどん速くなるのはなぜ？",
+  "st": [
+   {
+    "h": "テープの長さで、速さが分かる",
+    "p": [
+     "台車にテープをつけ、記録タイマーで点を打つ。1秒間に60回打つタイマーなら6打点で、50回なら5打点で0.1秒。",
+     "0.1秒で4cm進んだなら、速さは4÷0.1で40cm/s。同じ0.1秒ごとに切ったテープは、長いほど速い。"
+    ],
+    "k": [
+     "6打点",
+     "長いほど速い"
+    ],
+    "f": [
+     "速さ＝きょり÷時間",
+     "4cm÷0.1秒",
+     "40cm/s"
+    ]
+   },
+   {
+    "h": "斜面では、同じだけ速くなる",
+    "p": [
+     "静かに手をはなして斜面を下らせ、0.1秒ごとにテープを切った。長さは2、6、10、14cm。毎回4cmずつのびている。",
+     "0.1秒で4cm多く進むので、平均の速さは40cm/sずつふえる。ふえ方が一定になっている。"
+    ],
+    "k": [
+     "4cmずつのびている",
+     "ふえ方が一定"
+    ],
+    "g": {
+     "a": "0.1秒ごとのテープ。長さは2、6、10、14cmと4cmずつのびる",
+     "h": 172,
+     "s": "<rect x=\"66\" y=\"138\" width=\"24\" height=\"16\" class=\"p r\"/><text x=\"78\" y=\"132\" text-anchor=\"middle\" class=\"s\">2</text><rect x=\"108\" y=\"106\" width=\"24\" height=\"48\" class=\"p r\"/><text x=\"120\" y=\"100\" text-anchor=\"middle\" class=\"s\">6</text><rect x=\"150\" y=\"74\" width=\"24\" height=\"80\" class=\"p r\"/><text x=\"162\" y=\"68\" text-anchor=\"middle\" class=\"s\">10</text><rect x=\"192\" y=\"42\" width=\"24\" height=\"112\" class=\"p r\"/><text x=\"204\" y=\"36\" text-anchor=\"middle\" class=\"s\">14</text><path d=\"M52 154H234\"/><text x=\"44\" y=\"16\" text-anchor=\"middle\" class=\"s\">長さ[cm]</text>"
+    }
+   },
+   {
+    "h": "力が、ずっとはたらくから",
+    "p": [
+     "斜面の上の台車には、重力の一部が、斜面にそって下向きにはたらく。大きさは、斜面のどこでも同じ。だから、同じ割合で速くなる。",
+     "水平な面では、進む向きの力がない。摩擦がなければ、同じ速さでまっすぐ進む（等速直線運動）。運動を続けようとする、この性質が慣性。"
+    ],
+    "k": [
+     "斜面のどこでも同じ",
+     "同じ速さでまっすぐ進む"
+    ],
+    "g": {
+     "a": "斜面の上の2か所で、台車に同じ長さの矢印の力。水平な面の台車には、進む向きの力がない",
+     "h": 160,
+     "s": "<path d=\"M30 40L220 130H325\"/><g transform=\"translate(53 50.9) rotate(25.35)\"><rect x=\"-24\" y=\"-25\" width=\"48\" height=\"15\" rx=\"2\" class=\"p\"/><circle cx=\"-14\" cy=\"-6\" r=\"6\" class=\"p\"/><circle cx=\"14\" cy=\"-6\" r=\"6\" class=\"p\"/></g><g transform=\"translate(140 92.1) rotate(25.35)\"><rect x=\"-24\" y=\"-25\" width=\"48\" height=\"15\" rx=\"2\" class=\"p\"/><circle cx=\"-14\" cy=\"-6\" r=\"6\" class=\"p\"/><circle cx=\"14\" cy=\"-6\" r=\"6\" class=\"p\"/></g><g transform=\"translate(275 130) rotate(0)\"><rect x=\"-24\" y=\"-25\" width=\"48\" height=\"15\" rx=\"2\" class=\"p\"/><circle cx=\"-14\" cy=\"-6\" r=\"6\" class=\"p\"/><circle cx=\"14\" cy=\"-6\" r=\"6\" class=\"p\"/></g><g transform=\"translate(53 50.8947) rotate(25.35)\"><path class=\"r\" d=\"M27 -18H55m-8 -6l8 6l-8 6\"/></g><g transform=\"translate(140 92.1053) rotate(25.35)\"><path class=\"r\" d=\"M27 -18H55m-8 -6l8 6l-8 6\"/></g><text x=\"190\" y=\"32\" text-anchor=\"start\" class=\"s\">斜面にそう力は</text><text x=\"190\" y=\"49\" text-anchor=\"start\" class=\"s\">どこでも同じ大きさ</text><text x=\"275\" y=\"92\" text-anchor=\"middle\" class=\"s\">前向きの力なし</text><text x=\"275\" y=\"150\" text-anchor=\"middle\" class=\"s\">水平な面</text>"
+    }
+   },
+   {
+    "h": "高さが、速さに変わる",
+    "p": [
+     "高い所の物体は、位置エネルギーをもつ。下るとそれが減り、減った分だけ、運動エネルギーがふえる。",
+     "摩擦や空気の抵抗がなければ、2つの和はいつも同じ。この和が力学的エネルギー。表は、和を10とした例。"
+    ],
+    "k": [
+     "減った分だけ、運動エネルギーがふえる",
+     "2つの和はいつも同じ"
+    ],
+    "tb": [
+     [
+      "場所",
+      "位置 ＋ 運動 ＝ 和"
+     ],
+     [
+      "いちばん上",
+      "10 ＋ 0 ＝ 10"
+     ],
+     [
+      "半分の高さ",
+      "5 ＋ 5 ＝ 10"
+     ],
+     [
+      "水平な面",
+      "0 ＋ 10 ＝ 10"
+     ]
+    ]
+   },
+   {
+    "h": "入試では、ここを聞かれる",
+    "p": [
+     "平均の速さは、その区間だけで考える。上のテープで0.1秒から0.3秒までなら、6＋10で16cmを0.2秒で進み、80cm/s。",
+     "「速くなるのは、力が大きくなるから」はまちがい。同じ斜面なら、力の大きさは変わらない。傾きが急なほど、力も速さのふえ方も大きい。"
+    ],
+    "k": [
+     "その区間だけで考える",
+     "力の大きさは変わらない"
+    ],
+    "f": [
+     "6cm＋10cm＝16cm",
+     "16cm÷0.2秒",
+     "80cm/s"
+    ]
+   }
+  ],
+  "q": [
+   "r103",
+   "r004",
+   "r006",
+   "xr09",
+   "xr58"
+  ]
+ },
+ {
+  "id": "kr08",
+  "s": "r",
+  "u": "化学",
+  "v": 1,
+  "t": "氷が水にうくのは、なぜ？",
+  "st": [
+   {
+    "h": "同じ体積で、質量をくらべる",
+    "p": [
+     "鉄と木、どちらが重い？ 大きさがちがうと、くらべられない。そこで、1cm³あたりの質量でくらべる。これが密度。",
+     "体積20cm³で質量36gの物体なら、36÷20で1.8g/cm³。密度は物質ごとに決まっているので、何でできているかの手がかりになる。"
+    ],
+    "k": [
+     "1cm³あたりの質量",
+     "物質ごとに決まっている"
+    ],
+    "f": [
+     "密度＝質量÷体積",
+     "36g÷20cm³",
+     "1.8g/cm³"
+    ]
+   },
+   {
+    "h": "うくかどうかは、密度で決まる",
+    "p": [
+     "液体より密度が小さい物体はうき、大きい物体はしずむ。水は1.00g/cm³、氷は約0.92g/cm³。だから、氷は水にうく。",
+     "全体の重さは関係ない。大きな氷の山も、海にうく。"
+    ],
+    "k": [
+     "液体より密度が小さい物体はうき",
+     "全体の重さは関係ない"
+    ],
+    "g": {
+     "a": "水の中で、密度0.92の氷はうき、密度7.87の鉄はしずんでいる",
+     "h": 186,
+     "s": "<rect x=\"62\" y=\"56\" width=\"216\" height=\"92\" class=\"water\"/><path d=\"M60 30V142Q60 150 68 150H272Q280 150 280 142V30\"/><path d=\"M62 56H278\"/><rect x=\"96\" y=\"52.3\" width=\"46\" height=\"46\" class=\"p\"/><text x=\"119\" y=\"80\" text-anchor=\"middle\">氷</text><rect x=\"196\" y=\"104\" width=\"44\" height=\"44\" class=\"p b\"/><text x=\"218\" y=\"131\" text-anchor=\"middle\">鉄</text><text x=\"119\" y=\"120\" text-anchor=\"middle\" class=\"s\">0.92</text><text x=\"218\" y=\"94\" text-anchor=\"middle\" class=\"s\">7.87</text><text x=\"170\" y=\"176\" text-anchor=\"middle\" class=\"s\">水は 1.00（数字は密度、g/cm³）</text>"
+    }
+   },
+   {
+    "h": "すがたが変わっても、質量は同じ",
+    "p": [
+     "物質は、温度によって固体、液体、気体に変わる。これが状態変化。",
+     "図の粒は、どれも12個。変わるのは、並び方や動き方と、間の広さ。だから体積は変わるが、質量は変わらない。"
+    ],
+    "k": [
+     "体積は変わるが、質量は変わらない"
+    ],
+    "g": {
+     "a": "固体、液体、気体の粒の図。粒はどれも12個で、気体では間が広い",
+     "h": 148,
+     "s": "<rect x=\"12\" y=\"26\" width=\"92\" height=\"92\"/><text x=\"58\" y=\"18\" text-anchor=\"middle\">固体</text><rect x=\"124\" y=\"26\" width=\"92\" height=\"92\"/><text x=\"170\" y=\"18\" text-anchor=\"middle\">液体</text><rect x=\"236\" y=\"26\" width=\"92\" height=\"92\"/><text x=\"282\" y=\"18\" text-anchor=\"middle\">気体</text><circle cx=\"32\" cy=\"77\" r=\"7\" class=\"lit\"/><circle cx=\"48\" cy=\"77\" r=\"7\" class=\"lit\"/><circle cx=\"64\" cy=\"77\" r=\"7\" class=\"lit\"/><circle cx=\"80\" cy=\"77\" r=\"7\" class=\"lit\"/><circle cx=\"32\" cy=\"93\" r=\"7\" class=\"lit\"/><circle cx=\"48\" cy=\"93\" r=\"7\" class=\"lit\"/><circle cx=\"64\" cy=\"93\" r=\"7\" class=\"lit\"/><circle cx=\"80\" cy=\"93\" r=\"7\" class=\"lit\"/><circle cx=\"32\" cy=\"109\" r=\"7\" class=\"lit\"/><circle cx=\"48\" cy=\"109\" r=\"7\" class=\"lit\"/><circle cx=\"64\" cy=\"109\" r=\"7\" class=\"lit\"/><circle cx=\"80\" cy=\"109\" r=\"7\" class=\"lit\"/><circle cx=\"134\" cy=\"109\" r=\"7\" class=\"lit\"/><circle cx=\"151\" cy=\"107\" r=\"7\" class=\"lit\"/><circle cx=\"168\" cy=\"110\" r=\"7\" class=\"lit\"/><circle cx=\"186\" cy=\"107\" r=\"7\" class=\"lit\"/><circle cx=\"204\" cy=\"109\" r=\"7\" class=\"lit\"/><circle cx=\"140\" cy=\"92\" r=\"7\" class=\"lit\"/><circle cx=\"159\" cy=\"90\" r=\"7\" class=\"lit\"/><circle cx=\"177\" cy=\"93\" r=\"7\" class=\"lit\"/><circle cx=\"197\" cy=\"91\" r=\"7\" class=\"lit\"/><circle cx=\"150\" cy=\"75\" r=\"7\" class=\"lit\"/><circle cx=\"170\" cy=\"74\" r=\"7\" class=\"lit\"/><circle cx=\"190\" cy=\"75\" r=\"7\" class=\"lit\"/><circle cx=\"248\" cy=\"40\" r=\"7\" class=\"lit\"/><circle cx=\"280\" cy=\"36\" r=\"7\" class=\"lit\"/><circle cx=\"312\" cy=\"44\" r=\"7\" class=\"lit\"/><circle cx=\"262\" cy=\"60\" r=\"7\" class=\"lit\"/><circle cx=\"298\" cy=\"64\" r=\"7\" class=\"lit\"/><circle cx=\"318\" cy=\"76\" r=\"7\" class=\"lit\"/><circle cx=\"246\" cy=\"82\" r=\"7\" class=\"lit\"/><circle cx=\"276\" cy=\"80\" r=\"7\" class=\"lit\"/><circle cx=\"302\" cy=\"96\" r=\"7\" class=\"lit\"/><circle cx=\"252\" cy=\"106\" r=\"7\" class=\"lit\"/><circle cx=\"284\" cy=\"108\" r=\"7\" class=\"lit\"/><circle cx=\"317\" cy=\"109\" r=\"7\" class=\"lit\"/><text x=\"58\" y=\"138\" text-anchor=\"middle\" class=\"s\">きちんと並ぶ</text><text x=\"170\" y=\"138\" text-anchor=\"middle\" class=\"s\">動き回る</text><text x=\"282\" y=\"138\" text-anchor=\"middle\" class=\"s\">広く飛び回る</text>"
+    }
+   },
+   {
+    "h": "水は、こおると体積がふえる",
+    "p": [
+     "多くの物質は、液体から固体になると体積が減る。ところが水は反対で、こおると体積がふえる。",
+     "92gの水は92cm³。こおると、質量は92gのままで、体積は約100cm³になる。計算すると、氷の密度が水より小さいわけが分かる。"
+    ],
+    "k": [
+     "こおると体積がふえる",
+     "質量は92gのまま"
+    ],
+    "tb": [
+     [
+      "92gの",
+      "体積",
+      "密度"
+     ],
+     [
+      "水",
+      "92cm³",
+      "1.00g/cm³"
+     ],
+     [
+      "氷（約）",
+      "100cm³",
+      "0.92g/cm³"
+     ]
+    ]
+   },
+   {
+    "h": "入試では、ここを聞かれる",
+    "p": [
+     "氷を加熱したグラフには、平らな所が2つある。とける0℃（融点）と、沸騰する100℃（沸点）。加えた熱が状態を変えるのに使われ、温度が上がらない。",
+     "密度の計算では、割る順に注意。質量を体積で割る。状態変化で質量も変わる、はまちがい。"
+    ],
+    "k": [
+     "平らな所が2つ",
+     "質量を体積で割る"
+    ],
+    "g": {
+     "a": "氷を加熱したときの温度のグラフ。0℃と100℃で平らになる",
+     "h": 196,
+     "s": "<path d=\"M58 131H308\" class=\"g\"/><text x=\"50\" y=\"136\" text-anchor=\"end\" class=\"s\">0</text><path d=\"M58 83.5H308\" class=\"g\"/><text x=\"50\" y=\"88.5\" text-anchor=\"end\" class=\"s\">50</text><path d=\"M58 36H308\" class=\"g\"/><text x=\"50\" y=\"41\" text-anchor=\"end\" class=\"s\">100</text><path d=\"M58 176V18m-4 6l4-6l4 6M58 169H314m-6-4l6 4l-6 4\"/><path d=\"M58 150L83 131H138L198 36H293\" class=\"r\"/><text x=\"106.75\" y=\"122\" text-anchor=\"middle\" class=\"s\">とけている</text><text x=\"245.5\" y=\"56\" text-anchor=\"middle\" class=\"s\">沸騰している</text><text x=\"66\" y=\"16\" text-anchor=\"start\" class=\"s\">温度[℃]</text><text x=\"252\" y=\"188\" text-anchor=\"middle\" class=\"s\">加熱した時間</text>"
+    }
+   }
+  ],
+  "q": [
+   "r040",
+   "r105",
+   "r066",
+   "r149",
+   "xr59"
+  ]
+ },
+ {
+  "id": "km10",
+  "s": "m",
+  "u": "数と式",
+  "v": 1,
+  "t": "文字式は、同じ仲間だけまとめる",
+  "st": [
+   {
+    "h": "xは、xどうしで集める",
+    "p": [
+     "2x＋3は、長さxの棒が2本と、1が3つ。そこにx＋1をたすと、棒は3本、1は4つになる。",
+     "xの棒と1は、ちがう仲間。だから、3x＋4から先はまとめられない。7xにはしない。"
+    ],
+    "k": [
+     "3x＋4から先はまとめられない"
+    ],
+    "g": {
+     "a": "xの棒が2本と1が3つ、xの棒が1本と1が1つ。合わせると棒が3本と1が4つ",
+     "h": 116,
+     "s": "<text x=\"12\" y=\"24\" text-anchor=\"start\" class=\"s\">2x＋3</text><rect x=\"70\" y=\"11\" width=\"46\" height=\"16\" class=\"water ln\"/><text x=\"93\" y=\"24\" text-anchor=\"middle\" class=\"s\">x</text><rect x=\"120\" y=\"11\" width=\"46\" height=\"16\" class=\"water ln\"/><text x=\"143\" y=\"24\" text-anchor=\"middle\" class=\"s\">x</text><rect x=\"170\" y=\"11\" width=\"14\" height=\"16\" class=\"p\"/><rect x=\"188\" y=\"11\" width=\"14\" height=\"16\" class=\"p\"/><rect x=\"206\" y=\"11\" width=\"14\" height=\"16\" class=\"p\"/><text x=\"12\" y=\"54\" text-anchor=\"start\" class=\"s\">x＋1</text><rect x=\"70\" y=\"41\" width=\"46\" height=\"16\" class=\"water ln\"/><text x=\"93\" y=\"54\" text-anchor=\"middle\" class=\"s\">x</text><rect x=\"120\" y=\"41\" width=\"14\" height=\"16\" class=\"p\"/><path d=\"M12 74H328\"/><text x=\"12\" y=\"102\" text-anchor=\"start\" class=\"s\">3x＋4</text><rect x=\"70\" y=\"89\" width=\"46\" height=\"16\" class=\"water ln\"/><text x=\"93\" y=\"102\" text-anchor=\"middle\" class=\"s\">x</text><rect x=\"120\" y=\"89\" width=\"46\" height=\"16\" class=\"water ln\"/><text x=\"143\" y=\"102\" text-anchor=\"middle\" class=\"s\">x</text><rect x=\"170\" y=\"89\" width=\"46\" height=\"16\" class=\"water ln\"/><text x=\"193\" y=\"102\" text-anchor=\"middle\" class=\"s\">x</text><rect x=\"220\" y=\"89\" width=\"14\" height=\"16\" class=\"p\"/><rect x=\"238\" y=\"89\" width=\"14\" height=\"16\" class=\"p\"/><rect x=\"256\" y=\"89\" width=\"14\" height=\"16\" class=\"p\"/><rect x=\"274\" y=\"89\" width=\"14\" height=\"16\" class=\"p\"/>"
+    },
+    "f": [
+     "(2x＋3)＋(x＋1)＝3x＋4"
+    ]
+   },
+   {
+    "h": "かっこの前の−は、中の全部に",
+    "p": [
+     "5x−(2x−3)で、ひきたいのは「2xより3小さい数」。2xをひくと、3だけひきすぎになる。だから3をたして、もどす。",
+     "x＝4で確かめよう。20−5は15。答えの式も、3×4＋3で15。"
+    ],
+    "k": [
+     "3だけひきすぎ"
+    ],
+    "f": [
+     "5x−(2x−3)＝5x−2x＋3",
+     "5x−(2x−3)＝3x＋3"
+    ]
+   },
+   {
+    "h": "分数は、分母をそろえて1つに",
+    "p": [
+     "分母が3と2なので、6にそろえる。左は分母も分子も2倍、右は分母も分子も3倍にする。",
+     "分子にかっこを付けたまま、1つにまとめる。前の段階と同じで、−3×(−2)は＋6になる。"
+    ],
+    "k": [
+     "かっこを付けたまま"
+    ],
+    "f": [
+     "(2x＋1)/3−(x−2)/2",
+     "(2(2x＋1)−3(x−2))/6",
+     "(4x＋2−3x＋6)/6",
+     "(x＋8)/6"
+    ]
+   },
+   {
+    "h": "かけ算は、4つの面積をたす",
+    "p": [
+     "たてがx＋2、横がx＋3の長方形を、4つに切る。面積はx²、3x、2x、6。同じ仲間の3xと2xは、5xになる。",
+     "(x−1)²も(x−1)×(x−1)と見れば、同じように4つのかけ算。x²、−x、−x、1をたす。"
+    ],
+    "k": [
+     "4つに切る",
+     "4つのかけ算"
+    ],
+    "g": {
+     "a": "たてx＋2、横x＋3の長方形を4つに切った図。面積はx²、3x、2x、6",
+     "h": 166,
+     "s": "<rect x=\"95\" y=\"30\" width=\"90\" height=\"90\" class=\"water ln\"/><rect x=\"185\" y=\"30\" width=\"54\" height=\"90\" class=\"p\"/><rect x=\"95\" y=\"120\" width=\"90\" height=\"36\" class=\"p\"/><rect x=\"185\" y=\"120\" width=\"54\" height=\"36\" class=\"p\"/><text x=\"140\" y=\"80\" text-anchor=\"middle\">x²</text><text x=\"212\" y=\"80\" text-anchor=\"middle\">3x</text><text x=\"140\" y=\"143\" text-anchor=\"middle\">2x</text><text x=\"212\" y=\"143\" text-anchor=\"middle\">6</text><text x=\"140\" y=\"22\" text-anchor=\"middle\" class=\"s\">x</text><text x=\"212\" y=\"22\" text-anchor=\"middle\" class=\"s\">3</text><text x=\"85\" y=\"80\" text-anchor=\"end\" class=\"s\">x</text><text x=\"85\" y=\"143\" text-anchor=\"end\" class=\"s\">2</text>"
+    },
+    "f": [
+     "(x＋2)(x＋3)＝x²＋5x＋6",
+     "(x−1)²＝x²−2x＋1"
+    ]
+   },
+   {
+    "h": "入試では、ここを聞かれる",
+    "p": [
+     "(x＋2)(x＋3)−(x−1)²のように、今までの形を組み合わせて計算する。ひく式は、広げてもかっこを残しておく。",
+     "まちがえやすいのは2つ。分数の計算で、方程式のように6をかけて分母を消さない。(x−1)²をx²＋1としない。"
+    ],
+    "k": [
+     "かっこを残しておく",
+     "分母を消さない"
+    ],
+    "f": [
+     "(x²＋5x＋6)−(x²−2x＋1)",
+     "x²＋5x＋6−x²＋2x−1",
+     "7x＋5"
+    ]
+   }
+  ],
+  "q": []
+ },
+ {
+  "id": "km11",
+  "s": "m",
+  "u": "関数",
+  "v": 1,
+  "t": "反比例は、かけた数がいつも同じ",
+  "st": [
+   {
+    "h": "かけると、いつも12",
+    "p": [
+     "面積が12cm²の長方形をつくる。横をxcm、たてをycmとすると、xが2ならyは6、xが3ならyは4。",
+     "xを2倍にすると、yは半分になる。でも、かけた数はいつも12。こういう関係を反比例という。"
+    ],
+    "k": [
+     "かけた数はいつも12"
+    ],
+    "tb": [
+     [
+      "x",
+      "1",
+      "2",
+      "3",
+      "4",
+      "6",
+      "12"
+     ],
+     [
+      "y",
+      "12",
+      "6",
+      "4",
+      "3",
+      "2",
+      "1"
+     ]
+    ]
+   },
+   {
+    "h": "点が1つ分かれば、式が決まる",
+    "p": [
+     "かけると12だから、xy＝12。yは、12をxで割ったものになる。この12を比例定数という。",
+     "グラフが(3，4)を通ると分かれば、3×4で、比例定数は12。1つの点から、式をつくれる。"
+    ],
+    "k": [
+     "3×4で、比例定数は12"
+    ],
+    "f": [
+     "xy＝12",
+     "y＝12/(x)"
+    ]
+   },
+   {
+    "h": "グラフは、2つの曲線",
+    "p": [
+     "表の点を、なめらかにつなぐ。xが−3ならyは−4で、かけると12。だから左下にも曲線ができる。この2つを双曲線という。",
+     "曲線は軸に近づくけれど、ふれない。0に何をかけても、12にはならないから。"
+    ],
+    "k": [
+     "左下にも曲線ができる",
+     "ふれない"
+    ],
+    "g": {
+     "a": "y＝12/xのグラフ。右上と左下に曲線があり、(3，4)と(−3，−4)を通る",
+     "h": 224,
+     "s": "<path d=\"M74 24V216\" class=\"g\"/><path d=\"M74 216H266\" class=\"g\"/><path d=\"M98 24V216\" class=\"g\"/><path d=\"M74 192H266\" class=\"g\"/><path d=\"M122 24V216\" class=\"g\"/><path d=\"M74 168H266\" class=\"g\"/><path d=\"M146 24V216\" class=\"g\"/><path d=\"M74 144H266\" class=\"g\"/><path d=\"M194 24V216\" class=\"g\"/><path d=\"M74 96H266\" class=\"g\"/><path d=\"M218 24V216\" class=\"g\"/><path d=\"M74 72H266\" class=\"g\"/><path d=\"M242 24V216\" class=\"g\"/><path d=\"M74 48H266\" class=\"g\"/><path d=\"M266 24V216\" class=\"g\"/><path d=\"M74 24H266\" class=\"g\"/><path d=\"M66 120H274\"/><path d=\"M170 220V20\"/><path d=\"M188.0 24.0L189.9 33.4L191.9 41.1L193.8 47.5L195.8 53.0L197.8 57.7L199.7 61.8L201.7 65.4L203.6 68.6L205.6 71.4L207.5 73.9L209.4 76.2L211.4 78.3L213.3 80.1L215.3 81.9L217.2 83.4L219.2 84.9L221.2 86.2L223.1 87.5L225.1 88.6L227.0 89.7L228.9 90.7L230.9 91.6L232.8 92.5L234.8 93.3L236.8 94.1L238.7 94.8L240.7 95.5L242.6 96.2L244.6 96.8L246.5 97.4L248.4 98.0L250.4 98.5L252.3 99.0L254.3 99.5L256.2 100.0L258.2 100.4L260.1 100.8L262.1 101.2L264.1 101.6L266.0 102.0\" class=\"r\"/><path d=\"M152.0 216.0L150.1 206.6L148.1 198.9L146.2 192.5L144.2 187.0L142.2 182.3L140.3 178.2L138.3 174.6L136.4 171.4L134.4 168.6L132.5 166.1L130.6 163.8L128.6 161.7L126.7 159.9L124.7 158.1L122.8 156.6L120.8 155.1L118.8 153.8L116.9 152.5L114.9 151.4L113.0 150.3L111.1 149.3L109.1 148.4L107.2 147.5L105.2 146.7L103.2 145.9L101.3 145.2L99.3 144.5L97.4 143.8L95.4 143.2L93.5 142.6L91.6 142.0L89.6 141.5L87.7 141.0L85.7 140.5L83.8 140.0L81.8 139.6L79.8 139.2L77.9 138.8L75.9 138.4L74.0 138.0\" class=\"r\"/><text x=\"284\" y=\"125\" text-anchor=\"middle\" class=\"s\">x</text><text x=\"170\" y=\"14\" text-anchor=\"middle\" class=\"s\">y</text><text x=\"162\" y=\"134\" text-anchor=\"middle\" class=\"s\">O</text><circle cx=\"194\" cy=\"48\" r=\"3.5\" class=\"k\"/><circle cx=\"146\" cy=\"192\" r=\"3.5\" class=\"k\"/><circle cx=\"206\" cy=\"72\" r=\"3.5\" class=\"k\"/><circle cx=\"134\" cy=\"168\" r=\"3.5\" class=\"k\"/><circle cx=\"218\" cy=\"84\" r=\"3.5\" class=\"k\"/><circle cx=\"122\" cy=\"156\" r=\"3.5\" class=\"k\"/><circle cx=\"242\" cy=\"96\" r=\"3.5\" class=\"k\"/><circle cx=\"98\" cy=\"144\" r=\"3.5\" class=\"k\"/><text x=\"215\" y=\"68\" text-anchor=\"start\" class=\"s\">(3，4)</text><text x=\"125\" y=\"182\" text-anchor=\"end\" class=\"s\">(−3，−4)</text>"
+    }
+   },
+   {
+    "h": "直線との交点は、両方の式に合う",
+    "p": [
+     "さっきの曲線の上に、x座標が3の点Aがある。y座標は12÷3で4。",
+     "傾きが2の直線がAを通る。Aは直線の上の点でもあるので、y＝2x＋bにx＝3、y＝4を入れると、bが分かる。"
+    ],
+    "k": [
+     "直線の上の点でもある"
+    ],
+    "g": {
+     "a": "y＝12/xの曲線と、傾き2の直線が、点A(3，4)で交わる",
+     "h": 224,
+     "s": "<path d=\"M74 24V216\" class=\"g\"/><path d=\"M74 216H266\" class=\"g\"/><path d=\"M98 24V216\" class=\"g\"/><path d=\"M74 192H266\" class=\"g\"/><path d=\"M122 24V216\" class=\"g\"/><path d=\"M74 168H266\" class=\"g\"/><path d=\"M146 24V216\" class=\"g\"/><path d=\"M74 144H266\" class=\"g\"/><path d=\"M194 24V216\" class=\"g\"/><path d=\"M74 96H266\" class=\"g\"/><path d=\"M218 24V216\" class=\"g\"/><path d=\"M74 72H266\" class=\"g\"/><path d=\"M242 24V216\" class=\"g\"/><path d=\"M74 48H266\" class=\"g\"/><path d=\"M266 24V216\" class=\"g\"/><path d=\"M74 24H266\" class=\"g\"/><path d=\"M66 120H274\"/><path d=\"M170 220V20\"/><path d=\"M188.0 24.0L189.9 33.4L191.9 41.1L193.8 47.5L195.8 53.0L197.8 57.7L199.7 61.8L201.7 65.4L203.6 68.6L205.6 71.4L207.5 73.9L209.4 76.2L211.4 78.3L213.3 80.1L215.3 81.9L217.2 83.4L219.2 84.9L221.2 86.2L223.1 87.5L225.1 88.6L227.0 89.7L228.9 90.7L230.9 91.6L232.8 92.5L234.8 93.3L236.8 94.1L238.7 94.8L240.7 95.5L242.6 96.2L244.6 96.8L246.5 97.4L248.4 98.0L250.4 98.5L252.3 99.0L254.3 99.5L256.2 100.0L258.2 100.4L260.1 100.8L262.1 101.2L264.1 101.6L266.0 102.0\" class=\"r\"/><path d=\"M152.0 216.0L150.1 206.6L148.1 198.9L146.2 192.5L144.2 187.0L142.2 182.3L140.3 178.2L138.3 174.6L136.4 171.4L134.4 168.6L132.5 166.1L130.6 163.8L128.6 161.7L126.7 159.9L124.7 158.1L122.8 156.6L120.8 155.1L118.8 153.8L116.9 152.5L114.9 151.4L113.0 150.3L111.1 149.3L109.1 148.4L107.2 147.5L105.2 146.7L103.2 145.9L101.3 145.2L99.3 144.5L97.4 143.8L95.4 143.2L93.5 142.6L91.6 142.0L89.6 141.5L87.7 141.0L85.7 140.5L83.8 140.0L81.8 139.6L79.8 139.2L77.9 138.8L75.9 138.4L74.0 138.0\" class=\"r\"/><text x=\"284\" y=\"125\" text-anchor=\"middle\" class=\"s\">x</text><text x=\"170\" y=\"14\" text-anchor=\"middle\" class=\"s\">y</text><text x=\"162\" y=\"134\" text-anchor=\"middle\" class=\"s\">O</text><path d=\"M134 216L230 24\" class=\"bl\"/><circle cx=\"206\" cy=\"72\" r=\"5\" class=\"k\"/><text x=\"216\" y=\"67\" text-anchor=\"start\">A(3，4)</text>"
+    },
+    "f": [
+     "4＝2×3＋b",
+     "b＝−2",
+     "y＝2x−2"
+    ]
+   },
+   {
+    "h": "入試では、ここを聞かれる",
+    "p": [
+     "さっきの曲線の上で、xもyも整数の点はいくつ？ 12をわり切る数は、1、2、3、4、6、12の6つ。負の数も6つあるので、合わせて12個。",
+     "変域は、向きに注意。xが3から6に増えると、yは4から2に減る。答えは、小さいほうを左に書く。"
+    ],
+    "k": [
+     "負の数も6つ",
+     "小さいほうを左に書く"
+    ],
+    "f": [
+     "3≦x≦6",
+     "2≦y≦4"
+    ]
+   }
+  ],
+  "q": []
+ },
+ {
+  "id": "kr09",
+  "s": "r",
+  "u": "物理",
+  "v": 1,
+  "t": "滑車や斜面を使うと、何が楽になる？",
+  "st": [
+   {
+    "h": "仕事は、力×動いたきょり",
+    "p": [
+     "理科の「仕事」は、力を加えて、その向きに物体を動かすこと。重さ20Nの荷物を、ゆっくり3m持ち上げると、仕事は60J(ジュール)。",
+     "荷物を持ったまま止まっているときは、動いたきょりが0。だから、つかれても、仕事は0になる。"
+    ],
+    "k": [
+     "その向きに物体を動かす",
+     "仕事は0"
+    ],
+    "f": [
+     "仕事＝力×力の向きに動いたきょり",
+     "20N×3m",
+     "60J"
+    ]
+   },
+   {
+    "h": "動滑車は、2本のひもで支える",
+    "p": [
+     "荷物といっしょに動くのが動滑車。荷物は、左右2本のひもで支えられる。20Nを2本で分けるので、引く力は半分の10N。",
+     "動かない定滑車は、引く向きを変えるだけ。ここでは、滑車やひもの重さ、摩擦は考えない。"
+    ],
+    "k": [
+     "2本で分ける",
+     "引く向きを変えるだけ"
+    ],
+    "g": {
+     "a": "動滑車に20Nの荷物。左右のひもが10Nずつ支え、定滑車を通して10Nで引く",
+     "h": 198,
+     "s": "<path d=\"M60 18H230\" class=\"b\"/><path d=\"M90 18V122A20 20 0 0 0 130 122V52A26 26 0 0 1 182 52V150\"/><circle cx=\"110\" cy=\"122\" r=\"16\" class=\"p\"/><circle cx=\"110\" cy=\"122\" r=\"2.5\" class=\"k\"/><path d=\"M110 122V160\"/><path d=\"M156 18V52\"/><circle cx=\"156\" cy=\"52\" r=\"22\" class=\"p\"/><circle cx=\"156\" cy=\"52\" r=\"2.5\" class=\"k\"/><rect x=\"82\" y=\"160\" width=\"56\" height=\"30\" class=\"water ln\"/><text x=\"110\" y=\"180\" text-anchor=\"middle\">20N</text><path d=\"M90 92V58m-6 8l6 -8l6 8\" class=\"r\"/><path d=\"M130 92V62m-6 8l6 -8l6 8\" class=\"r\"/><path d=\"M182 124V156m-6 -8l6 8l6 -8\" class=\"r\"/><text x=\"82\" y=\"80\" text-anchor=\"end\" class=\"s\">10N</text><text x=\"138\" y=\"100\" text-anchor=\"start\" class=\"s\">10N</text><text x=\"194\" y=\"152\" text-anchor=\"start\">引く力10N</text><text x=\"194\" y=\"48\" text-anchor=\"start\" class=\"s\">定滑車</text><text x=\"76\" y=\"128\" text-anchor=\"end\" class=\"s\">動滑車</text>"
+    }
+   },
+   {
+    "h": "その代わり、2倍の長さを引く",
+    "p": [
+     "荷物を3m上げるには、左右のひもを、どちらも3mずつ短くする。だから、手で引く長さは3＋3で6m。",
+     "力は半分でも、きょりが2倍。仕事は60Jのままになる。道具を使っても仕事の大きさは変わらないことを、仕事の原理という。"
+    ],
+    "k": [
+     "どちらも3mずつ短くする",
+     "仕事の大きさは変わらない"
+    ],
+    "f": [
+     "力は半分　10N",
+     "きょりは2倍　6m",
+     "10N×6m＝60J"
+    ]
+   },
+   {
+    "h": "斜面でも、仕事は60Jのまま",
+    "p": [
+     "同じ荷物を、長さ5mの斜面にそって、3mの高さまで引く。摩擦がなければ、仕事はやっぱり60J。だから、引く力は60÷5で12N。",
+     "楽になるのは、力の大きさ。その分、長く引く。"
+    ],
+    "k": [
+     "引く力は60÷5で12N"
+    ],
+    "g": {
+     "a": "高さ3m、長さ5mの斜面で、荷物を12Nの力で引き上げる",
+     "h": 156,
+     "s": "<path d=\"M70 140H214V32Z\"/><g transform=\"translate(105 113.75) rotate(-36.87)\"><rect x=\"-14\" y=\"-20\" width=\"28\" height=\"20\" class=\"water ln\"/><path d=\"M14 -10H46m-8 -6l8 6l-8 6\" class=\"r\"/></g><text x=\"126\" y=\"68\" text-anchor=\"end\">12N</text><text x=\"180\" y=\"42\" text-anchor=\"end\">5m</text><text x=\"223\" y=\"92\" text-anchor=\"start\">3m</text><path d=\"M204 140v-10h10\"/>"
+    },
+    "tb": [
+     [
+      "引き上げ方",
+      "力×きょり＝仕事"
+     ],
+     [
+      "そのまま",
+      "20N×3m＝60J"
+     ],
+     [
+      "動滑車",
+      "10N×6m＝60J"
+     ],
+     [
+      "斜面",
+      "12N×5m＝60J"
+     ]
+    ]
+   },
+   {
+    "h": "入試では、ここを聞かれる",
+    "p": [
+     "引く力と長さのほかに、仕事率も問われる。1秒あたりの仕事のことで、60Jに12秒かかれば、60÷12で5W(ワット)。",
+     "荷物が上がった3mを、ひもを引いた長さにしない。「動滑車の重さは2N」とあれば、荷物にたした22Nを2本で分けて、11N。"
+    ],
+    "k": [
+     "1秒あたりの仕事",
+     "ひもを引いた長さにしない"
+    ],
+    "f": [
+     "仕事率＝仕事÷かかった時間",
+     "60J÷12秒",
+     "5W"
+    ]
+   }
+  ],
+  "q": [
+   "r005",
+   "r104",
+   "xr30",
+   "xr15",
+   "xr20"
+  ]
+ },
+ {
+  "id": "kr10",
+  "s": "r",
+  "u": "化学",
+  "v": 1,
+  "t": "電流を流すと、物質が分かれるのはなぜ？",
+  "st": [
+   {
+    "h": "水にとけて、イオンに分かれる",
+    "p": [
+     "塩化銅を水にとかすと、青い水溶液になる。中では、＋の電気をもつ銅イオンと、−の電気をもつ塩化物イオンに分かれている。",
+     "＋は銅イオン1個に2つ分、−は塩化物イオン1個に1つ分。つり合うように、塩化物イオンの数は2倍ある。"
+    ],
+    "k": [
+     "塩化物イオンの数は2倍"
+    ],
+    "f": [
+     "CuCl₂ → Cu²⁺ ＋ 2Cl⁻",
+     "銅イオン：塩化物イオン＝1：2"
+    ]
+   },
+   {
+    "h": "イオンは、反対の電気の極へ",
+    "p": [
+     "電源の−極につないだほうが陰極、＋極につないだほうが陽極。",
+     "＋と−は引き合う。だから電流を流すと、＋の銅イオンは陰極へ、−の塩化物イオンは陽極へ動く。"
+    ],
+    "k": [
+     "＋の銅イオンは陰極へ",
+     "−の塩化物イオンは陽極へ"
+    ],
+    "g": {
+     "a": "塩化銅水溶液に電極を2本入れた図。銅イオンは陰極へ、塩化物イオンは陽極へ動く",
+     "h": 200,
+     "s": "<rect x=\"50\" y=\"78\" width=\"240\" height=\"116\" class=\"water\"/><path d=\"M50 62V194H290V62\"/><path d=\"M85 52V24H140\"/><path d=\"M255 52V24H200\"/><rect x=\"140\" y=\"10\" width=\"60\" height=\"28\" class=\"p\"/><text x=\"170\" y=\"30\" text-anchor=\"middle\" class=\"s\">電源</text><text x=\"130\" y=\"18\" text-anchor=\"middle\">−</text><text x=\"211\" y=\"18\" text-anchor=\"middle\">＋</text><rect x=\"80\" y=\"52\" width=\"10\" height=\"124\" class=\"k\"/><rect x=\"250\" y=\"52\" width=\"10\" height=\"124\" class=\"k\"/><text x=\"70\" y=\"50\" text-anchor=\"end\">陰極</text><text x=\"270\" y=\"50\" text-anchor=\"start\">陽極</text><circle cx=\"180\" cy=\"100\" r=\"17\" class=\"p\"/><text x=\"180\" y=\"105\" text-anchor=\"middle\" class=\"s\">Cu²⁺</text><path d=\"M158 100H102m8 -6l-8 6l8 6\" class=\"r\"/><circle cx=\"165\" cy=\"135\" r=\"17\" class=\"p\"/><text x=\"165\" y=\"140\" text-anchor=\"middle\" class=\"s\">Cl⁻</text><path d=\"M187 135H240m-8 -6l8 6l-8 6\" class=\"r\"/><circle cx=\"135\" cy=\"170\" r=\"17\" class=\"p\"/><text x=\"135\" y=\"175\" text-anchor=\"middle\" class=\"s\">Cl⁻</text><path d=\"M157 170H240m-8 -6l8 6l-8 6\" class=\"r\"/>"
+    }
+   },
+   {
+    "h": "極で、電子を受け渡す",
+    "p": [
+     "陰極に着いた銅イオンは、電子を2個受け取って、赤色の銅になる。陽極では、塩化物イオンが電子を1個ずつわたし、2個で気体の塩素になる。",
+     "青色のもとは銅イオン。銅になって減るので、水溶液の青色はうすくなる。"
+    ],
+    "k": [
+     "電子を2個受け取って",
+     "青色はうすくなる"
+    ],
+    "tb": [
+     [
+      "極",
+      "変化(e⁻は電子)"
+     ],
+     [
+      "陰極",
+      "Cu²⁺ ＋ 2e⁻ → Cu"
+     ],
+     [
+      "陽極",
+      "2Cl⁻ → Cl₂ ＋ 2e⁻"
+     ]
+    ]
+   },
+   {
+    "h": "塩酸や水も、分けられる",
+    "p": [
+     "塩酸の中には、水素イオンと塩化物イオンがある。＋の水素イオンは陰極へ行き、気体の水素になる。",
+     "水は、そのままでは電流が流れにくい。水酸化ナトリウムを少しとかして流すと、水素と酸素に分かれる。"
+    ],
+    "k": [
+     "＋の水素イオンは陰極へ",
+     "電流が流れにくい"
+    ],
+    "tb": [
+     [
+      "分けるもの",
+      "陰極",
+      "陽極"
+     ],
+     [
+      "塩化銅水溶液",
+      "銅",
+      "塩素"
+     ],
+     [
+      "塩酸",
+      "水素",
+      "塩素"
+     ],
+     [
+      "水",
+      "水素",
+      "酸素"
+     ]
+    ]
+   },
+   {
+    "h": "入試では、ここを聞かれる",
+    "p": [
+     "何がどちらの極にできるかと、その調べ方が問われる。水素は、火をつけると音を立てて燃える。塩素は、プールの消毒薬のようなにおい。",
+     "水では、水素と酸素の体積の比が2：1。水素が8cm³なら、酸素は4cm³。逆にしない。陰極と陽極は、電源のどちらの極につないだかで決める。"
+    ],
+    "k": [
+     "体積の比が2：1",
+     "電源のどちらの極につないだか"
+    ],
+    "f": [
+     "2H₂O → 2H₂ ＋ O₂",
+     "水素：酸素＝2：1",
+     "8cm³：4cm³"
+    ]
+   }
+  ],
+  "q": [
+   "xr35",
+   "r086",
+   "r044",
+   "xr54"
+  ]
+ },
+ {
+  "id": "kr11",
+  "s": "r",
+  "u": "地学",
+  "v": 1,
+  "t": "はなれた地層が、つながっていると分かるのはなぜ？",
+  "st": [
+   {
+    "h": "大きいつぶほど、岸の近くに",
+    "p": [
+     "川は、れき、砂、泥を海へ運ぶ。大きいれきは先にしずみ、小さい泥は沖まで運ばれて、ゆっくりしずむ。",
+     "だから、れきの層は岸の近く、泥の層は沖でできたと分かる。つぶの直径は、れきが2mm以上、泥は約0.06mmより小さい。"
+    ],
+    "k": [
+     "れきの層は岸の近く",
+     "泥の層は沖"
+    ],
+    "g": {
+     "a": "川から海へ運ばれた土砂。岸の近くにれき、次に砂、沖に泥が積もる",
+     "h": 174,
+     "s": "<path d=\"M62 46L320 150V46Z\" class=\"water\"/><path d=\"M20 46H62L320 150V170H20Z\" class=\"sand\"/><path d=\"M62 46H320\" class=\"bl\"/><circle cx=\"80\" cy=\"64.2558\" r=\"5.5\" class=\"p\"/><circle cx=\"93\" cy=\"69.4961\" r=\"5.5\" class=\"p\"/><circle cx=\"106\" cy=\"74.7364\" r=\"5.5\" class=\"p\"/><circle cx=\"119\" cy=\"79.9767\" r=\"5.5\" class=\"p\"/><circle cx=\"132\" cy=\"85.2171\" r=\"5.5\" class=\"p\"/><circle cx=\"148\" cy=\"88.6667\" r=\"2.6\" class=\"k\"/><circle cx=\"157\" cy=\"92.2946\" r=\"2.6\" class=\"k\"/><circle cx=\"166\" cy=\"95.9225\" r=\"2.6\" class=\"k\"/><circle cx=\"175\" cy=\"99.5504\" r=\"2.6\" class=\"k\"/><circle cx=\"184\" cy=\"103.178\" r=\"2.6\" class=\"k\"/><circle cx=\"193\" cy=\"106.806\" r=\"2.6\" class=\"k\"/><circle cx=\"202\" cy=\"110.434\" r=\"2.6\" class=\"k\"/><circle cx=\"211\" cy=\"114.062\" r=\"2.6\" class=\"k\"/><circle cx=\"220\" cy=\"117.69\" r=\"2.6\" class=\"k\"/><circle cx=\"232\" cy=\"120.527\" r=\"0.6\" class=\"k\"/><circle cx=\"238\" cy=\"122.946\" r=\"0.6\" class=\"k\"/><circle cx=\"244\" cy=\"125.364\" r=\"0.6\" class=\"k\"/><circle cx=\"250\" cy=\"127.783\" r=\"0.6\" class=\"k\"/><circle cx=\"256\" cy=\"130.202\" r=\"0.6\" class=\"k\"/><circle cx=\"262\" cy=\"132.62\" r=\"0.6\" class=\"k\"/><circle cx=\"268\" cy=\"135.039\" r=\"0.6\" class=\"k\"/><circle cx=\"274\" cy=\"137.457\" r=\"0.6\" class=\"k\"/><circle cx=\"280\" cy=\"139.876\" r=\"0.6\" class=\"k\"/><circle cx=\"286\" cy=\"142.295\" r=\"0.6\" class=\"k\"/><circle cx=\"292\" cy=\"144.713\" r=\"0.6\" class=\"k\"/><circle cx=\"298\" cy=\"147.132\" r=\"0.6\" class=\"k\"/><circle cx=\"304\" cy=\"149.55\" r=\"0.6\" class=\"k\"/><circle cx=\"310\" cy=\"151.969\" r=\"0.6\" class=\"k\"/><circle cx=\"316\" cy=\"154.388\" r=\"0.6\" class=\"k\"/><text x=\"32\" y=\"34\" text-anchor=\"middle\">川</text><text x=\"113\" y=\"112\" text-anchor=\"end\">れき</text><text x=\"184\" y=\"132\" text-anchor=\"end\">砂</text><text x=\"262\" y=\"158\" text-anchor=\"end\">泥</text><text x=\"300\" y=\"34\" text-anchor=\"middle\">海</text><path d=\"M44 29H74m-7 -5l7 5l-7 5\" class=\"r\"/>"
+    }
+   },
+   {
+    "h": "下の層ほど、古い",
+    "p": [
+     "土砂は、前に積もった層の上に積もる。大きな力で上下が逆になっていなければ、下の層ほど古い。",
+     "図は、下から、れき、砂、泥の順。つぶが小さくなったので、この場所は、だんだん岸から遠くなったと考えられる。"
+    ],
+    "k": [
+     "下の層ほど古い",
+     "だんだん岸から遠くなった"
+    ],
+    "g": {
+     "a": "下かられき、砂、泥の順に重なった地層。下ほど古く、上ほど新しい",
+     "h": 164,
+     "s": "<rect x=\"70\" y=\"24\" width=\"80\" height=\"42\" class=\"mud\"/><text x=\"110\" y=\"50\" text-anchor=\"middle\" class=\"s\">泥の層</text><rect x=\"70\" y=\"66\" width=\"80\" height=\"42\" class=\"sand\"/><text x=\"110\" y=\"92\" text-anchor=\"middle\" class=\"s\">砂の層</text><rect x=\"70\" y=\"108\" width=\"80\" height=\"42\" class=\"p\"/><text x=\"110\" y=\"134\" text-anchor=\"middle\" class=\"s\">れきの層</text><path d=\"M176 146V28m-7 9l7 -9l7 9\" class=\"r\"/><text x=\"190\" y=\"44\" text-anchor=\"start\">新しい</text><text x=\"190\" y=\"62\" text-anchor=\"start\" class=\"s\">岸から遠い</text><text x=\"190\" y=\"132\" text-anchor=\"start\">古い</text><text x=\"190\" y=\"150\" text-anchor=\"start\" class=\"s\">岸に近い</text>"
+    }
+   },
+   {
+    "h": "化石で、場所や時代が分かる",
+    "p": [
+     "サンゴは、あたたかくて浅い海にすむ。その化石があれば、昔はそんな海だったと分かる。これが示相化石。",
+     "広い地域で、ある時代にだけ栄えた生物の化石なら、地層ができた時代が分かる。これが示準化石。表は古い順。"
+    ],
+    "k": [
+     "昔はそんな海だった",
+     "地層ができた時代が分かる"
+    ],
+    "tb": [
+     [
+      "時代",
+      "示準化石"
+     ],
+     [
+      "古生代",
+      "サンヨウチュウ"
+     ],
+     [
+      "中生代",
+      "アンモナイト"
+     ],
+     [
+      "新生代",
+      "ビカリア"
+     ]
+    ]
+   },
+   {
+    "h": "火山灰の層は、同じころの目印",
+    "p": [
+     "火山灰は、短い間に広い範囲に積もる。だから、同じ火山灰の層なら、はなれていても同じころのもの。固まると凝灰岩になる。",
+     "層の標高は、地表の標高から深さをひく。Aは50−8、Bは45−3で、どちらも42m。AとBでは、高さがそろっている。"
+    ],
+    "k": [
+     "短い間に広い範囲に積もる",
+     "地表の標高から深さをひく"
+    ],
+    "g": {
+     "a": "地点Aは標高50mで深さ8m、地点Bは標高45mで深さ3mに、火山灰の層の上面。どちらも標高42m",
+     "h": 164,
+     "s": "<text x=\"91\" y=\"18\" text-anchor=\"middle\">地点A</text><text x=\"91\" y=\"35\" text-anchor=\"middle\" class=\"s\">標高50m</text><rect x=\"56\" y=\"44\" width=\"70\" height=\"48\" class=\"mud\"/><rect x=\"56\" y=\"92\" width=\"70\" height=\"15\" class=\"tuff\"/><rect x=\"56\" y=\"107\" width=\"70\" height=\"51\" class=\"sand\"/><text x=\"249\" y=\"48\" text-anchor=\"middle\">地点B</text><text x=\"249\" y=\"65\" text-anchor=\"middle\" class=\"s\">標高45m</text><rect x=\"214\" y=\"74\" width=\"70\" height=\"18\" class=\"mud\"/><rect x=\"214\" y=\"92\" width=\"70\" height=\"15\" class=\"tuff\"/><rect x=\"214\" y=\"107\" width=\"70\" height=\"51\" class=\"sand\"/><path d=\"M126 92H214\" class=\"r d\"/><text x=\"170\" y=\"84\" text-anchor=\"middle\">42m</text><text x=\"170\" y=\"110\" text-anchor=\"middle\" class=\"s\">火山灰の層</text><path d=\"M44 44V92m-5 -7l5 7l5 -7\"/><text x=\"36\" y=\"73\" text-anchor=\"end\" class=\"s\">8m</text><path d=\"M296 74V92m-5 -7l5 7l5 -7\"/><text x=\"305\" y=\"88\" text-anchor=\"start\" class=\"s\">3m</text>"
+    }
+   },
+   {
+    "h": "入試では、ここを聞かれる",
+    "p": [
+     "まだほっていない地点Cの深さを問われる。層が水平で、Cの地表が標高48mなら、48−42で、深さ6mに同じ火山灰の層がある。",
+     "深さの8mと3mだけを見て、「Aのほうが低い」としない。標高に直してくらべる。標高がちがっていたら、低いほうへかたむいている。"
+    ],
+    "k": [
+     "標高に直してくらべる",
+     "低いほうへかたむいている"
+    ],
+    "f": [
+     "層の標高＝地表の標高−深さ",
+     "Cの深さ＝48m−42m",
+     "6m"
+    ]
+   }
+  ],
+  "q": [
+   "xr55",
+   "r075",
+   "r027",
+   "xr56",
+   "xr08"
+  ]
  }
 ]
